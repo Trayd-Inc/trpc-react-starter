@@ -11,9 +11,9 @@
     "dev:client": "npm run dev --workspace=client",
     "dev:server": "npm run dev --workspace=server",
     "build": "npm run build --workspace=server && npm run build --workspace=client",
-    "db:push": "npm run db:push --workspace=server",
-    "db:studio": "npm run db:studio --workspace=server",
-    "db:generate": "npm run db:generate --workspace=server"
+    "db:push": "cd server && npx prisma db push",
+    "db:studio": "cd server && npx prisma studio",
+    "db:generate": "cd server && npx prisma generate"
   },
   "devDependencies": {
     "concurrently": "^8.2.2",
