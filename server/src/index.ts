@@ -6,7 +6,9 @@ import { createContext } from "./trpc.js";
 
 const app = express();
 
-app.use(cors({ origin: "http://localhost:5173" }));
+const PORT = process.env.PORT || 8000;
+
+app.use(cors({ origin: `http://localhost:${PORT}` }));
 app.use(express.json());
 
 app.use(
@@ -16,8 +18,6 @@ app.use(
     createContext,
   })
 );
-
-const PORT = process.env.PORT || 8000;
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
