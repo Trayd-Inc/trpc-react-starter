@@ -1,22 +1,24 @@
-import { trpc } from "./utils/trpc";
-import logo from "./logo-dark-blue.png";
+import { useState } from "react";
+import { LoginPage } from "./pages/LoginPage";
+import { SchedulePage } from "./pages/SchedulePage";
+
+type Page = "login" | "schedule";
 
 function App() {
-  const hello = trpc.hello.useQuery();
+  const [page, setPage] = useState<Page>("login");
+  const [email, setEmail] = useState("");
+
+  if (page === "schedule") {
+    return <SchedulePage email={email} onLogout={() => setPage("login")} />;
+  }
 
   return (
-    <div className="min-h-screen bg-white flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">
-          {hello.data?.greeting ?? "Loading..."}
-        </h1>
-        <p className="text-gray-400 mb-8">
-          tRPC + React + Prisma
-        </p>
-        <img src={logo} alt="Trayd logo" className="mx-auto h-8" />
-      </div>
-
-    </div>
+    <LoginPage
+      onLogin={(e) => {
+        setEmail(e);
+        setPage("schedule");
+      }}
+    />
   );
 }
 

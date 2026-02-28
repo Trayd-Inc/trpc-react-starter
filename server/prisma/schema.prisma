@@ -12,3 +12,35 @@ model User {
     email String  @unique
     name  String?
 }
+
+model Worker {
+    id             Int          @id @default(autoincrement())
+    workerId       String       @unique
+    name           String
+    trade          String
+    classification String
+    hourlyRate     Float
+    travelTimes    TravelTime[]
+}
+
+model Project {
+    id                             Int          @id @default(autoincrement())
+    projectId                      String       @unique
+    projectName                    String
+    requiredJourneymanHoursPerWeek Int
+    plumberHoursNeeded             Int
+    electricianHoursNeeded         Int
+    painterHoursNeeded             Int
+    travelTimes                    TravelTime[]
+}
+
+model TravelTime {
+    id        Int     @id @default(autoincrement())
+    worker    Worker  @relation(fields: [workerId], references: [workerId])
+    workerId  String
+    project   Project @relation(fields: [projectId], references: [projectId])
+    projectId String
+    minutes   Int
+
+    @@unique([workerId, projectId])
+}
