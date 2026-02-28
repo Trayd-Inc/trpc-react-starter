@@ -9,12 +9,16 @@ export interface WorkerAssignment {
   trade: string;
   classification: string;
   hoursPerWeek: number;
+  laborCost: number;
+  travelCost: number;
+  totalCost: number;
 }
 
 export interface ProjectSchedule {
   projectId: string;
   projectName: string;
   workers: WorkerAssignment[];
+  totalCost: number;
 }
 
 export interface UnmetRequirement {

@@ -8,6 +8,7 @@ import type {
 } from "./types.js";
 import { buildSlots } from "./slots.js";
 import { assignWorkers } from "./assign.js";
+import { travelMinutes, TRAVEL_COST_PER_MIN, WORK_DAYS_PER_WEEK } from "./helpers.js";
 
 export type { WeeklySchedule, ProjectSchedule, WorkerAssignment, UnmetRequirement } from "./types.js";
 
@@ -31,20 +32,32 @@ function buildProjectSchedules(
   );
 
   for (const { worker, slot } of assignments) {
+    const laborCost = worker.hourlyRate * slot.hoursPerWorker;
+    const travelCost =
+      travelMinutes(worker, slot.project.projectId) *
+      2 * WORK_DAYS_PER_WEEK * TRAVEL_COST_PER_MIN;
+
     byProject.get(slot.project.projectId)?.push({
       workerId: worker.workerId,
       workerName: worker.name,
       trade: slot.trade,
       classification: worker.classification,
       hoursPerWeek: slot.hoursPerWorker,
+      laborCost,
+      travelCost,
+      totalCost: laborCost + travelCost,
     });
   }
 
-  return projects.map((p) => ({
-    projectId: p.projectId,
-    projectName: p.projectName,
-    workers: byProject.get(p.projectId) ?? [],
-  }));
+  return projects.map((p) => {
+    const workers = byProject.get(p.projectId) ?? [];
+    return {
+      projectId: p.projectId,
+      projectName: p.projectName,
+      workers,
+      totalCost: workers.reduce((sum, w) => sum + w.totalCost, 0),
+    };
+  });
 }
 
 /**

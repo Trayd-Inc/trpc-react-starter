@@ -1,7 +1,7 @@
 import type { WorkerWithTravel } from "./types.js";
 
-const TRAVEL_COST_PER_MIN = 0.5;
-const WORK_DAYS_PER_WEEK = 5;
+export const TRAVEL_COST_PER_MIN = 0.5;
+export const WORK_DAYS_PER_WEEK = 5;
 
 /**
  * Returns the one-way travel time in minutes from a worker's location to a
