@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "worker_count": 20,
+    "project_count": 5,
+    "journeyman_count": 7,
+    "weekly_capacity_journeyman_hours": 280,
+    "total_weekly_required_journeyman_hours": 80,
+    "time_unit_labor": "hours/week",
+    "time_unit_travel": "minutes",
+    "hierarchy": "Journeyman > Apprentice"
+  },
+  "workers": [
+    {
+      "worker_id": "W001",
+      "name": "Worker 1",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 22.45
+    },
+    {
+      "worker_id": "W002",
+      "name": "Worker 2",
+      "trade": "Electrician",
+      "classification": "Journeyman",
+      "hourly_rate": 88.5
+    },
+    {
+      "worker_id": "W003",
+      "name": "Worker 3",
+      "trade": "Painter",
+      "classification": "Journeyman",
+      "hourly_rate": 54.2
+    },
+    {
+      "worker_id": "W004",
+      "name": "Worker 4",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 28.75
+    },
+    {
+      "worker_id": "W005",
+      "name": "Worker 5",
+      "trade": "Electrician",
+      "classification": "Journeyman",
+      "hourly_rate": 79.3
+    },
+    {
+      "worker_id": "W006",
+      "name": "Worker 6",
+      "trade": "Painter",
+      "classification": "Apprentice",
+      "hourly_rate": 20.3
+    },
+    {
+      "worker_id": "W007",
+      "name": "Worker 7",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 33.95
+    },
+    {
+      "worker_id": "W008",
+      "name": "Worker 8",
+      "trade": "Electrician",
+      "classification": "Journeyman",
+      "hourly_rate": 46.8
+    },
+    {
+      "worker_id": "W009",
+      "name": "Worker 9",
+      "trade": "Painter",
+      "classification": "Apprentice",
+      "hourly_rate": 25.15
+    },
+    {
+      "worker_id": "W010",
+      "name": "Worker 10",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 29.4
+    },
+    {
+      "worker_id": "W011",
+      "name": "Worker 11",
+      "trade": "Electrician",
+      "classification": "Journeyman",
+      "hourly_rate": 62.15
+    },
+    {
+      "worker_id": "W012",
+      "name": "Worker 12",
+      "trade": "Painter",
+      "classification": "Apprentice",
+      "hourly_rate": 21.6
+    },
+    {
+      "worker_id": "W013",
+      "name": "Worker 13",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 27.85
+    },
+    {
+      "worker_id": "W014",
+      "name": "Worker 14",
+      "trade": "Electrician",
+      "classification": "Apprentice",
+      "hourly_rate": 30.2
+    },
+    {
+      "worker_id": "W015",
+      "name": "Worker 15",
+      "trade": "Painter",
+      "classification": "Journeyman",
+      "hourly_rate": 92.1
+    },
+    {
+      "worker_id": "W016",
+      "name": "Worker 16",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 23.45
+    },
+    {
+      "worker_id": "W017",
+      "name": "Worker 17",
+      "trade": "Electrician",
+      "classification": "Journeyman",
+      "hourly_rate": 58.9
+    },
+    {
+      "worker_id": "W018",
+      "name": "Worker 18",
+      "trade": "Painter",
+      "classification": "Apprentice",
+      "hourly_rate": 26.7
+    },
+    {
+      "worker_id": "W019",
+      "name": "Worker 19",
+      "trade": "Plumber",
+      "classification": "Apprentice",
+      "hourly_rate": 32.5
+    },
+    {
+      "worker_id": "W020",
+      "name": "Worker 20",
+      "trade": "Electrician",
+      "classification": "Apprentice",
+      "hourly_rate": 24.1
+    }
+  ],
+  "projects": [
+    {
+      "project_id": "P001",
+      "project_name": "Riverside Complex",
+      "required_journeyman_hours_per_week": 16,
+      "total_weekly_hours_needed": { "plumber": 32, "electrician": 32, "painter": 16 },
+      "travel_times_min": {
+        "W001": 12,
+        "W002": 44,
+        "W003": 84,
+        "W004": 20,
+        "W005": 96,
+        "W006": 4,
+        "W007": 72,
+        "W008": 52,
+        "W009": 16,
+        "W010": 100,
+        "W011": 28,
+        "W012": 60,
+        "W013": 36,
+        "W014": 48,
+        "W015": 8,
+        "W016": 64,
+        "W017": 40,
+        "W018": 80,
+        "W019": 56,
+        "W020": 32
+      }
+    },
+    {
+      "project_id": "P002",
+      "project_name": "Liberty Tower",
+      "required_journeyman_hours_per_week": 32,
+      "total_weekly_hours_needed": { "plumber": 48, "electrician": 48, "painter": 16 },
+      "travel_times_min": {
+        "W001": 88,
+        "W002": 16,
+        "W003": 4,
+        "W004": 68,
+        "W005": 32,
+        "W006": 52,
+        "W007": 12,
+        "W008": 92,
+        "W009": 44,
+        "W010": 80,
+        "W011": 60,
+        "W012": 24,
+        "W013": 100,
+        "W014": 8,
+        "W015": 36,
+        "W016": 72,
+        "W017": 28,
+        "W018": 20,
+        "W019": 48,
+        "W020": 100
+      }
+    },
+    {
+      "project_id": "P003",
+      "project_name": "Industrial Hub",
+      "required_journeyman_hours_per_week": 16,
+      "total_weekly_hours_needed": { "plumber": 32, "electrician": 32, "painter": 0 },
+      "travel_times_min": {
+        "W001": 24,
+        "W002": 72,
+        "W003": 56,
+        "W004": 8,
+        "W005": 44,
+        "W006": 92,
+        "W007": 28,
+        "W008": 16,
+        "W009": 60,
+        "W010": 4,
+        "W011": 36,
+        "W012": 80,
+        "W013": 12,
+        "W014": 88,
+        "W015": 64,
+        "W016": 48,
+        "W017": 100,
+        "W018": 32,
+        "W019": 20,
+        "W020": 52
+      }
+    },
+    {
+      "project_id": "P004",
+      "project_name": "Southside Renovation",
+      "required_journeyman_hours_per_week": 0,
+      "total_weekly_hours_needed": { "plumber": 16, "electrician": 16, "painter": 0 },
+      "travel_times_min": {
+        "W001": 52,
+        "W002": 32,
+        "W003": 12,
+        "W004": 88,
+        "W005": 60,
+        "W006": 20,
+        "W007": 100,
+        "W008": 4,
+        "W009": 76,
+        "W010": 24,
+        "W011": 84,
+        "W012": 44,
+        "W013": 56,
+        "W014": 16,
+        "W015": 92,
+        "W016": 36,
+        "W017": 8,
+        "W018": 68,
+        "W019": 40,
+        "W020": 48
+      }
+    },
+    {
+      "project_id": "P005",
+      "project_name": "Downtown Refresh",
+      "required_journeyman_hours_per_week": 16,
+      "total_weekly_hours_needed": { "plumber": 16, "electrician": 16, "painter": 16 },
+      "travel_times_min": {
+        "W001": 40,
+        "W002": 96,
+        "W003": 64,
+        "W004": 16,
+        "W005": 20,
+        "W006": 76,
+        "W007": 44,
+        "W008": 32,
+        "W009": 8,
+        "W010": 52,
+        "W011": 12,
+        "W012": 88,
+        "W013": 28,
+        "W014": 100,
+        "W015": 4,
+        "W016": 24,
+        "W017": 72,
+        "W018": 36,
+        "W019": 84,
+        "W020": 60
+      }
+    }
+  ]
+}
