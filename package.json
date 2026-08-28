@@ -11,6 +11,8 @@
     "dev:client": "npm run dev --workspace=client",
     "dev:server": "npm run dev --workspace=server",
     "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
     "db:push": "cd server && npx prisma db push",
     "db:studio": "cd server && npx prisma studio",
     "db:generate": "cd server && npx prisma generate"

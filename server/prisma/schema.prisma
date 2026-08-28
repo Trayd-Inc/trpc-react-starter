@@ -12,3 +12,98 @@ model User {
     email String  @unique
     name  String?
 }
+
+// ---------------------------------------------------------------------------
+// Provided dataset, loaded as-is.
+//
+// These tables are a direct transcription of the dataset JSON — same field
+// names, same units, nothing derived, no relations declared. They are input,
+// not a domain model. Design your own schema on top of them however you like.
+//
+// Units are the dataset's own: labour is HOURS PER WEEK, travel is MINUTES.
+// ---------------------------------------------------------------------------
+
+model RawWorker {
+    workerId       String @id @map("worker_id")
+    name           String
+    trade          String
+    classification String
+    hourlyRate     Float  @map("hourly_rate")
+
+    @@map("raw_worker")
+}
+
+model RawProject {
+    projectId                      String @id @map("project_id")
+    projectName                    String @map("project_name")
+    requiredJourneymanHoursPerWeek Int    @map("required_journeyman_hours_per_week")
+
+    @@map("raw_project")
+}
+
+// One row per entry of a project's total_weekly_hours_needed object.
+model RawProjectTradeHours {
+    projectId   String @map("project_id")
+    trade       String
+    weeklyHours Int    @map("weekly_hours")
+
+    @@id([projectId, trade])
+    @@map("raw_project_trade_hours")
+}
+
+// One row per entry of a project's travel_times_min object: how long this
+// worker takes to reach this project.
+model RawTravelTime {
+    projectId String @map("project_id")
+    workerId  String @map("worker_id")
+    minutes   Int
+
+    @@id([projectId, workerId])
+    @@map("raw_travel_time")
+}
+
+// The dataset's metadata block, flattened to key/value.
+model RawMetadata {
+    key   String @id
+    value String
+
+    @@map("raw_metadata")
+}
+
+// ---------------------------------------------------------------------------
+// Domain models (ours). NOTE: re-running trayd-onsite-setup.sh overwrites this
+// file — restore with `git checkout -- server/prisma/schema.prisma` and re-run
+// `npm run db:push`. Worker/project references are plain string keys on
+// purpose: the Raw tables declare no relations and get wiped on reseed, while
+// old schedules should survive as history.
+// ---------------------------------------------------------------------------
+
+model Schedule {
+    id             String       @id @default(cuid())
+    createdAt      DateTime     @default(now())
+    totalCost      Float
+    feasible       Boolean
+    // JSON-encoded Shortfall[] (Prisma has no Json type on SQLite)
+    shortfallsJson String       @default("[]")
+    // recalculation lineage
+    parentId       String?
+    fromDay        Int?
+    assignments    Assignment[]
+}
+
+model Assignment {
+    id              String   @id @default(cuid())
+    scheduleId      String
+    schedule        Schedule @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+    day             Int // 0=Mon .. 4=Fri
+    workerId        String
+    projectId       String
+    trade           String // normalized lowercase
+    isJourneyman    Boolean
+    hoursWorked     Float // productive
+    hoursPaid       Float // productive + round-trip commute
+    journeymanHours Float // portion credited to the journeyman requirement
+    cost            Float
+
+    @@index([scheduleId])
+}
