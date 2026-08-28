@@ -1,0 +1,499 @@
+[2026-03-07 16:23:22 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-07 16:23:22 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/28021.sock
+[2026-03-07 16:23:22 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-07 16:23:22 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/28021.sock
+[2026-03-07 16:23:22 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/28021.sock
+[2026-03-07 16:23:22 INFO chrome-native-host] Entering main message loop
+[2026-03-07 16:23:22 INFO chrome-native-host] Socket server listening for connections
+[2026-03-07 21:28:05 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-07 21:28:05 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-07 21:28:05 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/28021.sock
+[2026-03-07 21:28:05 INFO chrome-native-host] Removed empty socket directory
+[2026-03-07 21:28:05 INFO chrome-native-host] Chrome native host stopped
+[2026-03-07 21:28:46 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-07 21:28:46 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/18687.sock
+[2026-03-07 21:28:46 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-07 21:28:46 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/18687.sock
+[2026-03-07 21:28:46 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/18687.sock
+[2026-03-07 21:28:46 INFO chrome-native-host] Entering main message loop
+[2026-03-07 21:28:46 INFO chrome-native-host] Socket server listening for connections
+[2026-03-07 21:46:08 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-07 21:46:08 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-07 21:46:08 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/18687.sock
+[2026-03-07 21:46:08 INFO chrome-native-host] Removed empty socket directory
+[2026-03-07 21:46:08 INFO chrome-native-host] Chrome native host stopped
+[2026-03-07 21:50:16 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-07 21:50:16 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/27708.sock
+[2026-03-07 21:50:16 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-07 21:50:16 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/27708.sock
+[2026-03-07 21:50:16 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/27708.sock
+[2026-03-07 21:50:16 INFO chrome-native-host] Entering main message loop
+[2026-03-07 21:50:16 INFO chrome-native-host] Socket server listening for connections
+[2026-03-08 15:22:12 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-08 15:22:12 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-08 15:22:12 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/27708.sock
+[2026-03-08 15:22:12 INFO chrome-native-host] Removed empty socket directory
+[2026-03-08 15:22:12 INFO chrome-native-host] Chrome native host stopped
+[2026-03-08 15:22:17 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-08 15:22:17 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/3149.sock
+[2026-03-08 15:22:17 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-08 15:22:17 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/3149.sock
+[2026-03-08 15:22:17 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/3149.sock
+[2026-03-08 15:22:17 INFO chrome-native-host] Entering main message loop
+[2026-03-08 15:22:17 INFO chrome-native-host] Socket server listening for connections
+[2026-03-11 20:44:51 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-11 20:44:51 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-11 20:44:51 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/3149.sock
+[2026-03-11 20:44:51 INFO chrome-native-host] Removed empty socket directory
+[2026-03-11 20:44:51 INFO chrome-native-host] Chrome native host stopped
+[2026-03-11 20:44:56 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-11 20:44:56 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/39970.sock
+[2026-03-11 20:44:56 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-11 20:44:56 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/39970.sock
+[2026-03-11 20:44:56 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/39970.sock
+[2026-03-11 20:44:56 INFO chrome-native-host] Entering main message loop
+[2026-03-11 20:44:56 INFO chrome-native-host] Socket server listening for connections
+[2026-03-11 21:48:13 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-11 21:48:13 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-11 21:48:13 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/39970.sock
+[2026-03-11 21:48:13 INFO chrome-native-host] Removed empty socket directory
+[2026-03-11 21:48:13 INFO chrome-native-host] Chrome native host stopped
+[2026-03-11 21:48:20 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-11 21:48:20 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/20735.sock
+[2026-03-11 21:48:20 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-11 21:48:20 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/20735.sock
+[2026-03-11 21:48:20 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/20735.sock
+[2026-03-11 21:48:20 INFO chrome-native-host] Entering main message loop
+[2026-03-11 21:48:20 INFO chrome-native-host] Socket server listening for connections
+[2026-03-13 11:08:50 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-13 11:08:50 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-13 11:08:50 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/20735.sock
+[2026-03-13 11:08:50 INFO chrome-native-host] Removed empty socket directory
+[2026-03-13 11:08:50 INFO chrome-native-host] Chrome native host stopped
+[2026-03-13 11:11:27 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-13 11:11:27 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/83439.sock
+[2026-03-13 11:11:27 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-13 11:11:27 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/83439.sock
+[2026-03-13 11:11:27 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/83439.sock
+[2026-03-13 11:11:27 INFO chrome-native-host] Entering main message loop
+[2026-03-13 11:11:27 INFO chrome-native-host] Socket server listening for connections
+[2026-03-13 11:11:48 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-13 11:11:48 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-13 11:11:48 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/83439.sock
+[2026-03-13 11:11:48 INFO chrome-native-host] Removed empty socket directory
+[2026-03-13 11:11:48 INFO chrome-native-host] Chrome native host stopped
+[2026-03-13 11:11:56 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-13 11:11:56 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/84111.sock
+[2026-03-13 11:11:56 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-13 11:11:56 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/84111.sock
+[2026-03-13 11:11:56 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/84111.sock
+[2026-03-13 11:11:56 INFO chrome-native-host] Entering main message loop
+[2026-03-13 11:11:56 INFO chrome-native-host] Socket server listening for connections
+[2026-03-17 07:45:27 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-17 07:45:27 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-17 07:45:27 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/84111.sock
+[2026-03-17 07:45:27 INFO chrome-native-host] Removed empty socket directory
+[2026-03-17 07:45:27 INFO chrome-native-host] Chrome native host stopped
+[2026-03-17 09:46:55 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-17 09:46:55 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1404.sock
+[2026-03-17 09:46:55 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-17 09:46:55 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1404.sock
+[2026-03-17 09:46:55 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1404.sock
+[2026-03-17 09:46:55 INFO chrome-native-host] Entering main message loop
+[2026-03-17 09:46:55 INFO chrome-native-host] Socket server listening for connections
+[2026-03-19 15:55:12 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-19 15:55:12 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-19 15:55:12 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1404.sock
+[2026-03-19 15:55:12 INFO chrome-native-host] Removed empty socket directory
+[2026-03-19 15:55:12 INFO chrome-native-host] Chrome native host stopped
+[2026-03-19 15:55:16 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-19 15:55:16 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/36815.sock
+[2026-03-19 15:55:16 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-19 15:55:16 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/36815.sock
+[2026-03-19 15:55:16 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/36815.sock
+[2026-03-19 15:55:16 INFO chrome-native-host] Entering main message loop
+[2026-03-19 15:55:16 INFO chrome-native-host] Socket server listening for connections
+[2026-03-19 15:58:28 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-19 15:58:28 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-19 15:58:28 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/36815.sock
+[2026-03-19 15:58:28 INFO chrome-native-host] Removed empty socket directory
+[2026-03-19 15:58:28 INFO chrome-native-host] Chrome native host stopped
+[2026-03-19 15:58:40 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-19 15:58:40 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/38362.sock
+[2026-03-19 15:58:40 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-19 15:58:40 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/38362.sock
+[2026-03-19 15:58:40 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/38362.sock
+[2026-03-19 15:58:40 INFO chrome-native-host] Entering main message loop
+[2026-03-19 15:58:40 INFO chrome-native-host] Socket server listening for connections
+[2026-03-19 17:09:02 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-19 17:09:02 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-19 17:09:02 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/38362.sock
+[2026-03-19 17:09:02 INFO chrome-native-host] Removed empty socket directory
+[2026-03-19 17:09:02 INFO chrome-native-host] Chrome native host stopped
+[2026-03-19 17:42:03 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-19 17:42:03 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/74702.sock
+[2026-03-19 17:42:03 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-19 17:42:03 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/74702.sock
+[2026-03-19 17:42:03 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/74702.sock
+[2026-03-19 17:42:03 INFO chrome-native-host] Entering main message loop
+[2026-03-19 17:42:03 INFO chrome-native-host] Socket server listening for connections
+[2026-03-21 17:32:56 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-21 17:32:56 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-21 17:32:56 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/74702.sock
+[2026-03-21 17:32:56 INFO chrome-native-host] Removed empty socket directory
+[2026-03-21 17:32:56 INFO chrome-native-host] Chrome native host stopped
+[2026-03-21 17:33:36 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-21 17:33:36 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/75646.sock
+[2026-03-21 17:33:36 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-21 17:33:36 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/75646.sock
+[2026-03-21 17:33:36 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/75646.sock
+[2026-03-21 17:33:36 INFO chrome-native-host] Entering main message loop
+[2026-03-21 17:33:36 INFO chrome-native-host] Socket server listening for connections
+[2026-03-24 17:18:28 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-03-24 17:18:28 INFO chrome-native-host] Shutting down chrome native host
+[2026-03-24 17:18:28 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/75646.sock
+[2026-03-24 17:18:28 INFO chrome-native-host] Removed empty socket directory
+[2026-03-24 17:18:28 INFO chrome-native-host] Chrome native host stopped
+[2026-03-24 17:18:38 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-03-24 17:18:38 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/84938.sock
+[2026-03-24 17:18:38 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-03-24 17:18:38 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/84938.sock
+[2026-03-24 17:18:38 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/84938.sock
+[2026-03-24 17:18:38 INFO chrome-native-host] Entering main message loop
+[2026-03-24 17:18:38 INFO chrome-native-host] Socket server listening for connections
+[2026-04-01 17:49:37 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-01 17:49:37 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-01 17:49:37 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/84938.sock
+[2026-04-01 17:49:37 INFO chrome-native-host] Removed empty socket directory
+[2026-04-01 17:49:37 INFO chrome-native-host] Chrome native host stopped
+[2026-04-01 17:49:47 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-01 17:49:47 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/25618.sock
+[2026-04-01 17:49:47 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-01 17:49:47 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/25618.sock
+[2026-04-01 17:49:47 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/25618.sock
+[2026-04-01 17:49:47 INFO chrome-native-host] Entering main message loop
+[2026-04-01 17:49:47 INFO chrome-native-host] Socket server listening for connections
+[2026-04-02 14:12:25 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-02 14:12:25 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-02 14:12:25 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/25618.sock
+[2026-04-02 14:12:25 INFO chrome-native-host] Removed empty socket directory
+[2026-04-02 14:12:25 INFO chrome-native-host] Chrome native host stopped
+[2026-04-02 14:15:29 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-02 14:15:29 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/7996.sock
+[2026-04-02 14:15:29 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-02 14:15:29 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/7996.sock
+[2026-04-02 14:15:29 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/7996.sock
+[2026-04-02 14:15:29 INFO chrome-native-host] Entering main message loop
+[2026-04-02 14:15:29 INFO chrome-native-host] Socket server listening for connections
+[2026-04-03 12:03:52 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-03 12:03:52 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-03 12:03:52 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/7996.sock
+[2026-04-03 12:03:52 INFO chrome-native-host] Removed empty socket directory
+[2026-04-03 12:03:52 INFO chrome-native-host] Chrome native host stopped
+[2026-04-03 12:20:30 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-03 12:20:30 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/22598.sock
+[2026-04-03 12:20:30 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-03 12:20:30 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/22598.sock
+[2026-04-03 12:20:30 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/22598.sock
+[2026-04-03 12:20:30 INFO chrome-native-host] Entering main message loop
+[2026-04-03 12:20:30 INFO chrome-native-host] Socket server listening for connections
+[2026-04-09 11:14:06 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-09 11:14:06 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-09 11:14:06 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/22598.sock
+[2026-04-09 11:14:06 INFO chrome-native-host] Removed empty socket directory
+[2026-04-09 11:14:06 INFO chrome-native-host] Chrome native host stopped
+[2026-04-09 12:00:04 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-09 12:00:04 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/15849.sock
+[2026-04-09 12:00:04 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-09 12:00:04 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/15849.sock
+[2026-04-09 12:00:04 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/15849.sock
+[2026-04-09 12:00:04 INFO chrome-native-host] Entering main message loop
+[2026-04-09 12:00:04 INFO chrome-native-host] Socket server listening for connections
+[2026-04-10 10:30:09 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-10 10:30:09 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-10 10:30:09 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/15849.sock
+[2026-04-10 10:30:09 INFO chrome-native-host] Removed empty socket directory
+[2026-04-10 10:30:09 INFO chrome-native-host] Chrome native host stopped
+[2026-04-10 10:30:53 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-10 10:30:53 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/41558.sock
+[2026-04-10 10:30:53 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-10 10:30:53 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/41558.sock
+[2026-04-10 10:30:53 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/41558.sock
+[2026-04-10 10:30:53 INFO chrome-native-host] Entering main message loop
+[2026-04-10 10:30:53 INFO chrome-native-host] Socket server listening for connections
+[2026-04-10 10:31:10 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-10 10:31:10 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-10 10:31:10 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/41558.sock
+[2026-04-10 10:31:10 INFO chrome-native-host] Removed empty socket directory
+[2026-04-10 10:31:10 INFO chrome-native-host] Chrome native host stopped
+[2026-04-10 10:33:11 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-10 10:33:11 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/43697.sock
+[2026-04-10 10:33:11 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-10 10:33:11 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/43697.sock
+[2026-04-10 10:33:11 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/43697.sock
+[2026-04-10 10:33:11 INFO chrome-native-host] Entering main message loop
+[2026-04-10 10:33:11 INFO chrome-native-host] Socket server listening for connections
+[2026-04-13 15:50:20 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-13 15:50:20 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-13 15:50:20 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/43697.sock
+[2026-04-13 15:50:20 INFO chrome-native-host] Removed empty socket directory
+[2026-04-13 15:50:20 INFO chrome-native-host] Chrome native host stopped
+[2026-04-13 15:50:36 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-13 15:50:36 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/75632.sock
+[2026-04-13 15:50:36 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-13 15:50:36 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/75632.sock
+[2026-04-13 15:50:36 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/75632.sock
+[2026-04-13 15:50:36 INFO chrome-native-host] Entering main message loop
+[2026-04-13 15:50:36 INFO chrome-native-host] Socket server listening for connections
+[2026-04-21 19:31:12 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-21 19:31:12 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-21 19:31:12 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/75632.sock
+[2026-04-21 19:31:12 INFO chrome-native-host] Removed empty socket directory
+[2026-04-21 19:31:12 INFO chrome-native-host] Chrome native host stopped
+[2026-04-21 19:31:21 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-21 19:31:21 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/15726.sock
+[2026-04-21 19:31:21 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-21 19:31:21 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/15726.sock
+[2026-04-21 19:31:21 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/15726.sock
+[2026-04-21 19:31:21 INFO chrome-native-host] Entering main message loop
+[2026-04-21 19:31:21 INFO chrome-native-host] Socket server listening for connections
+[2026-04-24 09:12:24 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-04-24 09:12:24 INFO chrome-native-host] Shutting down chrome native host
+[2026-04-24 09:12:24 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/15726.sock
+[2026-04-24 09:12:24 INFO chrome-native-host] Removed empty socket directory
+[2026-04-24 09:12:24 INFO chrome-native-host] Chrome native host stopped
+[2026-04-24 09:15:27 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-04-24 09:15:27 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1676.sock
+[2026-04-24 09:15:27 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-04-24 09:15:27 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1676.sock
+[2026-04-24 09:15:27 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1676.sock
+[2026-04-24 09:15:27 INFO chrome-native-host] Entering main message loop
+[2026-04-24 09:15:27 INFO chrome-native-host] Socket server listening for connections
+[2026-05-04 11:30:28 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-05-04 11:30:28 INFO chrome-native-host] Shutting down chrome native host
+[2026-05-04 11:30:28 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1676.sock
+[2026-05-04 11:30:28 INFO chrome-native-host] Removed empty socket directory
+[2026-05-04 11:30:28 INFO chrome-native-host] Chrome native host stopped
+[2026-05-04 11:30:34 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-05-04 11:30:34 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/69886.sock
+[2026-05-04 11:30:34 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-05-04 11:30:34 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/69886.sock
+[2026-05-04 11:30:34 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/69886.sock
+[2026-05-04 11:30:34 INFO chrome-native-host] Entering main message loop
+[2026-05-04 11:30:34 INFO chrome-native-host] Socket server listening for connections
+[2026-05-08 09:55:09 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-05-08 09:55:09 INFO chrome-native-host] Shutting down chrome native host
+[2026-05-08 09:55:09 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/69886.sock
+[2026-05-08 09:55:09 INFO chrome-native-host] Removed empty socket directory
+[2026-05-08 09:55:09 INFO chrome-native-host] Chrome native host stopped
+[2026-05-08 09:59:52 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-05-08 09:59:52 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1389.sock
+[2026-05-08 09:59:52 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-05-08 09:59:52 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1389.sock
+[2026-05-08 09:59:52 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1389.sock
+[2026-05-08 09:59:52 INFO chrome-native-host] Entering main message loop
+[2026-05-08 09:59:52 INFO chrome-native-host] Socket server listening for connections
+[2026-05-28 00:46:26 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-05-28 00:46:26 INFO chrome-native-host] Shutting down chrome native host
+[2026-05-28 00:46:26 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1389.sock
+[2026-05-28 00:46:26 INFO chrome-native-host] Removed empty socket directory
+[2026-05-28 00:46:26 INFO chrome-native-host] Chrome native host stopped
+[2026-05-28 07:52:49 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-05-28 07:52:49 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1832.sock
+[2026-05-28 07:52:49 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-05-28 07:52:49 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1832.sock
+[2026-05-28 07:52:49 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1832.sock
+[2026-05-28 07:52:49 INFO chrome-native-host] Entering main message loop
+[2026-05-28 07:52:49 INFO chrome-native-host] Socket server listening for connections
+[2026-05-28 07:54:42 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-05-28 07:54:42 INFO chrome-native-host] Shutting down chrome native host
+[2026-05-28 07:54:42 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1832.sock
+[2026-05-28 07:54:42 INFO chrome-native-host] Removed empty socket directory
+[2026-05-28 07:54:42 INFO chrome-native-host] Chrome native host stopped
+[2026-05-29 06:29:53 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-05-29 06:29:53 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/75583.sock
+[2026-05-29 06:29:53 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-05-29 06:29:53 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/75583.sock
+[2026-05-29 06:29:53 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/75583.sock
+[2026-05-29 06:29:53 INFO chrome-native-host] Entering main message loop
+[2026-05-29 06:29:53 INFO chrome-native-host] Socket server listening for connections
+[2026-06-05 22:21:35 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-06-05 22:21:35 INFO chrome-native-host] Shutting down chrome native host
+[2026-06-05 22:21:35 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/75583.sock
+[2026-06-05 22:21:35 INFO chrome-native-host] Removed empty socket directory
+[2026-06-05 22:21:35 INFO chrome-native-host] Chrome native host stopped
+[2026-06-06 12:25:26 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-06-06 12:25:26 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1337.sock
+[2026-06-06 12:25:26 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-06-06 12:25:26 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1337.sock
+[2026-06-06 12:25:26 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1337.sock
+[2026-06-06 12:25:26 INFO chrome-native-host] Entering main message loop
+[2026-06-06 12:25:26 INFO chrome-native-host] Socket server listening for connections
+[2026-06-12 08:38:25 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-06-12 08:38:25 INFO chrome-native-host] Shutting down chrome native host
+[2026-06-12 08:38:25 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1337.sock
+[2026-06-12 08:38:25 INFO chrome-native-host] Removed empty socket directory
+[2026-06-12 08:38:25 INFO chrome-native-host] Chrome native host stopped
+[2026-06-12 08:38:33 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-06-12 08:38:33 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/26490.sock
+[2026-06-12 08:38:33 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-06-12 08:38:33 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/26490.sock
+[2026-06-12 08:38:33 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/26490.sock
+[2026-06-12 08:38:33 INFO chrome-native-host] Entering main message loop
+[2026-06-12 08:38:33 INFO chrome-native-host] Socket server listening for connections
+[2026-06-23 13:10:27 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-06-23 13:10:27 INFO chrome-native-host] Shutting down chrome native host
+[2026-06-23 13:10:27 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/26490.sock
+[2026-06-23 13:10:27 INFO chrome-native-host] Removed empty socket directory
+[2026-06-23 13:10:27 INFO chrome-native-host] Chrome native host stopped
+[2026-06-23 13:12:49 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-06-23 13:12:49 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1412.sock
+[2026-06-23 13:12:49 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-06-23 13:12:49 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1412.sock
+[2026-06-23 13:12:49 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1412.sock
+[2026-06-23 13:12:49 INFO chrome-native-host] Entering main message loop
+[2026-06-23 13:12:49 INFO chrome-native-host] Socket server listening for connections
+[2026-06-30 22:08:33 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-06-30 22:08:33 INFO chrome-native-host] Shutting down chrome native host
+[2026-06-30 22:08:33 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1412.sock
+[2026-06-30 22:08:33 INFO chrome-native-host] Removed empty socket directory
+[2026-06-30 22:08:33 INFO chrome-native-host] Chrome native host stopped
+[2026-07-01 17:14:00 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-07-01 17:14:00 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1390.sock
+[2026-07-01 17:14:00 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-07-01 17:14:00 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1390.sock
+[2026-07-01 17:14:00 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1390.sock
+[2026-07-01 17:14:00 INFO chrome-native-host] Entering main message loop
+[2026-07-01 17:14:00 INFO chrome-native-host] Socket server listening for connections
+[2026-07-10 21:59:02 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-07-10 21:59:02 INFO chrome-native-host] Shutting down chrome native host
+[2026-07-10 21:59:02 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1390.sock
+[2026-07-10 21:59:02 INFO chrome-native-host] Removed empty socket directory
+[2026-07-10 21:59:02 INFO chrome-native-host] Chrome native host stopped
+[2026-07-10 22:00:31 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-07-10 22:00:31 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1403.sock
+[2026-07-10 22:00:31 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-07-10 22:00:31 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1403.sock
+[2026-07-10 22:00:31 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1403.sock
+[2026-07-10 22:00:31 INFO chrome-native-host] Entering main message loop
+[2026-07-10 22:00:31 INFO chrome-native-host] Socket server listening for connections
+[2026-08-09 16:27:28 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-09 16:27:28 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-09 16:27:29 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1403.sock
+[2026-08-09 16:27:29 INFO chrome-native-host] Removed empty socket directory
+[2026-08-09 16:27:29 INFO chrome-native-host] Chrome native host stopped
+[2026-08-09 16:31:54 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-09 16:31:54 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/2802.sock
+[2026-08-09 16:31:54 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-09 16:31:54 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/2802.sock
+[2026-08-09 16:31:54 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/2802.sock
+[2026-08-09 16:31:54 INFO chrome-native-host] Entering main message loop
+[2026-08-09 16:31:54 INFO chrome-native-host] Socket server listening for connections
+[2026-08-16 21:24:04 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-16 21:24:04 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-16 21:24:04 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/2802.sock
+[2026-08-16 21:24:04 INFO chrome-native-host] Removed empty socket directory
+[2026-08-16 21:24:04 INFO chrome-native-host] Chrome native host stopped
+[2026-08-16 21:25:53 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-16 21:25:53 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1361.sock
+[2026-08-16 21:25:53 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-16 21:25:53 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1361.sock
+[2026-08-16 21:25:53 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1361.sock
+[2026-08-16 21:25:53 INFO chrome-native-host] Entering main message loop
+[2026-08-16 21:25:53 INFO chrome-native-host] Socket server listening for connections
+[2026-08-16 21:26:33 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-16 21:26:33 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-16 21:26:33 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1361.sock
+[2026-08-16 21:26:33 INFO chrome-native-host] Removed empty socket directory
+[2026-08-16 21:26:33 INFO chrome-native-host] Chrome native host stopped
+[2026-08-16 21:27:55 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-16 21:27:55 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/1619.sock
+[2026-08-16 21:27:55 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-16 21:27:55 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/1619.sock
+[2026-08-16 21:27:55 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/1619.sock
+[2026-08-16 21:27:55 INFO chrome-native-host] Entering main message loop
+[2026-08-16 21:27:55 INFO chrome-native-host] Socket server listening for connections
+[2026-08-16 21:33:24 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-16 21:33:24 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-16 21:33:24 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/1619.sock
+[2026-08-16 21:33:24 INFO chrome-native-host] Removed empty socket directory
+[2026-08-16 21:33:24 INFO chrome-native-host] Chrome native host stopped
+[2026-08-16 21:42:37 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-16 21:42:37 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/2357.sock
+[2026-08-16 21:42:37 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-16 21:42:37 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/2357.sock
+[2026-08-16 21:42:37 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/2357.sock
+[2026-08-16 21:42:37 INFO chrome-native-host] Entering main message loop
+[2026-08-16 21:42:37 INFO chrome-native-host] Socket server listening for connections
+[2026-08-22 14:59:13 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-22 14:59:13 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-22 14:59:13 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/2357.sock
+[2026-08-22 14:59:13 INFO chrome-native-host] Removed empty socket directory
+[2026-08-22 14:59:13 INFO chrome-native-host] Chrome native host stopped
+[2026-08-22 14:59:20 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-22 14:59:20 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/64523.sock
+[2026-08-22 14:59:20 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-22 14:59:20 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/64523.sock
+[2026-08-22 14:59:20 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/64523.sock
+[2026-08-22 14:59:20 INFO chrome-native-host] Entering main message loop
+[2026-08-22 14:59:20 INFO chrome-native-host] Socket server listening for connections
+[2026-08-24 20:56:31 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-24 20:56:31 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-24 20:56:31 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/64523.sock
+[2026-08-24 20:56:31 INFO chrome-native-host] Removed empty socket directory
+[2026-08-24 20:56:31 INFO chrome-native-host] Chrome native host stopped
+[2026-08-24 20:56:39 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-24 20:56:39 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/74521.sock
+[2026-08-24 20:56:39 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-24 20:56:39 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/74521.sock
+[2026-08-24 20:56:39 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/74521.sock
+[2026-08-24 20:56:39 INFO chrome-native-host] Entering main message loop
+[2026-08-24 20:56:39 INFO chrome-native-host] Socket server listening for connections
+[2026-08-24 21:01:55 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-24 21:01:55 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-24 21:01:55 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/74521.sock
+[2026-08-24 21:01:55 INFO chrome-native-host] Removed empty socket directory
+[2026-08-24 21:01:55 INFO chrome-native-host] Chrome native host stopped
+[2026-08-24 21:02:16 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-24 21:02:16 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/76108.sock
+[2026-08-24 21:02:16 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-24 21:02:16 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/76108.sock
+[2026-08-24 21:02:16 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/76108.sock
+[2026-08-24 21:02:16 INFO chrome-native-host] Entering main message loop
+[2026-08-24 21:02:16 INFO chrome-native-host] Socket server listening for connections
+[2026-08-25 17:34:33 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-25 17:34:33 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-25 17:34:33 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/76108.sock
+[2026-08-25 17:34:33 INFO chrome-native-host] Removed empty socket directory
+[2026-08-25 17:34:33 INFO chrome-native-host] Chrome native host stopped
+[2026-08-25 17:34:37 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-25 17:34:37 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/48520.sock
+[2026-08-25 17:34:37 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-25 17:34:37 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/48520.sock
+[2026-08-25 17:34:37 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/48520.sock
+[2026-08-25 17:34:37 INFO chrome-native-host] Entering main message loop
+[2026-08-25 17:34:37 INFO chrome-native-host] Socket server listening for connections
+[2026-08-27 13:27:33 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-27 13:27:33 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-27 13:27:33 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/48520.sock
+[2026-08-27 13:27:33 INFO chrome-native-host] Removed empty socket directory
+[2026-08-27 13:27:33 INFO chrome-native-host] Chrome native host stopped
+[2026-08-27 18:08:26 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-27 18:08:26 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/22888.sock
+[2026-08-27 18:08:26 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-27 18:08:26 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/22888.sock
+[2026-08-27 18:08:26 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/22888.sock
+[2026-08-27 18:08:26 INFO chrome-native-host] Entering main message loop
+[2026-08-27 18:08:26 INFO chrome-native-host] Socket server listening for connections
+[2026-08-27 18:08:30 INFO chrome-native-host] Chrome disconnected (EOF received)
+[2026-08-27 18:08:30 INFO chrome-native-host] Shutting down chrome native host
+[2026-08-27 18:08:30 INFO chrome-native-host] Cleaned up socket: /tmp/claude-mcp-browser-bridge-stephan/22888.sock
+[2026-08-27 18:08:30 INFO chrome-native-host] Removed empty socket directory
+[2026-08-27 18:08:30 INFO chrome-native-host] Chrome native host stopped
+[2026-08-27 18:10:15 INFO chrome-native-host] Chrome native host starting (version 0.1.0)
+[2026-08-27 18:10:15 INFO chrome-native-host] Creating socket listener: /tmp/claude-mcp-browser-bridge-stephan/2036.sock
+[2026-08-27 18:10:15 INFO chrome-native-host] Created socket directory: /tmp/claude-mcp-browser-bridge-stephan
+[2026-08-27 18:10:15 INFO chrome-native-host] Socket created successfully at: /tmp/claude-mcp-browser-bridge-stephan/2036.sock
+[2026-08-27 18:10:15 INFO chrome-native-host] Socket location: /tmp/claude-mcp-browser-bridge-stephan/2036.sock
+[2026-08-27 18:10:15 INFO chrome-native-host] Entering main message loop
+[2026-08-27 18:10:15 INFO chrome-native-host] Socket server listening for connections

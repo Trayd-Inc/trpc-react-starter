@@ -1,0 +1,653 @@
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 12:04:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 12:04:58 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-08-20 12:04:59 [warn] [Intercom] The App ID in your code snippet has not been set. Set it to your App ID found in settings to complete installation: https://app.intercom.com/a/apps/_/settings/web
+2025-08-20 12:05:50 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-20 12:05:52 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-20 12:09:28 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-08-20 12:37:37 [error] Potential permissions policy violation: fullscreen is not allowed in this document.
+2025-08-20 12:37:37 [warn] Received message does not conform to basic message shape, ignoring
+2025-08-20 15:02:01 [error] Permissions policy violation: fullscreen is not allowed in this document.
+2025-08-20 15:02:01 [error] Uncaught (in promise) TypeError: Disallowed by permissions policy
+2025-08-20 15:02:02 [error] Permissions policy violation: fullscreen is not allowed in this document.
+2025-08-20 15:02:02 [error] Uncaught (in promise) TypeError: Disallowed by permissions policy
+2025-08-20 15:05:02 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-08-20 15:16:45 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:46 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:47 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:48 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:49 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:49 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:49 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:50 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:50 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:16:50 [error] Uncaught TypeError: Cannot read properties of null (reading 'focus')
+2025-08-20 15:18:09 [error] Potential permissions policy violation: fullscreen is not allowed in this document.
+2025-08-20 15:18:09 [warn] Received message does not conform to basic message shape, ignoring
+2025-08-20 15:19:05 [error] Potential permissions policy violation: fullscreen is not allowed in this document.
+2025-08-20 15:19:05 [warn] Received message does not conform to basic message shape, ignoring
+2025-08-20 16:13:41 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-08-20 16:13:41 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 16:17:28 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 16:17:28 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-08-20 16:17:28 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-20 16:17:29 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-20 16:27:45 [warn]   WARN  [Statsig] Failed to flush events.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-20 16:27:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-20 16:27:45 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-08-20 16:27:49 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-20 16:27:50 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-08-25 10:25:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-08-25 10:25:05 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-08-25 10:25:09 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-25 10:25:10 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-08-25 10:40:59 [error] undefined
+2025-08-25 10:40:59 [error] undefined
+2025-08-25 10:40:59 [error] undefined
+2025-08-25 10:40:59 [error] undefined
+2025-08-25 10:40:59 [error] undefined
+2025-08-25 10:40:59 [error] undefined
+2025-08-26 00:05:46 [error] Uncaught (in promise) FetchError: Error fetching https://r.stripe.com/b: Failed to fetch
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-08 21:46:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-08 21:46:20 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-08 21:46:21 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-08 21:46:21 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-08 21:46:21 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-08 21:46:22 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-08 21:46:42 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-08 21:46:42 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-09 11:11:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-09 11:11:58 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-09 11:11:59 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-09 11:12:01 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-09 17:50:20 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-09 17:50:20 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-09 17:50:29 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-09 17:50:29 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-09 17:50:29 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-09 17:50:29 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-09 17:50:30 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-09 17:50:30 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-09 17:50:30 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-09 17:50:30 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-09 17:50:30 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-09 17:50:30 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-09 17:50:31 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-13 17:04:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-13 17:04:38 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-13 17:04:47 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-13 17:04:48 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-13 20:02:17 [warn]   WARN  [Statsig] Failed to flush events.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-13 20:02:17 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-13 20:02:17 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-13 20:02:21 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-13 20:02:23 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-13 23:28:19 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-13 23:28:19 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-18 07:45:12 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-18 07:45:12 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-18 07:55:24 [error] undefined
+2025-09-18 07:55:24 [error] undefined
+2025-09-18 07:55:24 [error] undefined
+2025-09-18 07:55:26 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-18 07:55:26 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-21 22:10:38 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-21 22:10:38 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-21 22:10:40 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-21 22:10:41 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-21 22:23:27 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-21 22:23:27 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-22 20:59:09 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-22 20:59:09 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-22 20:59:19 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-22 20:59:19 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-22 20:59:19 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-22 20:59:19 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-22 20:59:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-22 20:59:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-22 20:59:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-22 20:59:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-22 20:59:20 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-22 20:59:20 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-22 20:59:39 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-24 18:00:05 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-24 18:00:05 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-24 18:00:14 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-24 18:00:14 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-24 18:00:15 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-24 18:00:16 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-25 11:08:03 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-25 11:08:03 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-25 11:08:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-25 11:08:59 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-25 11:09:00 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-25 11:09:01 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-09-30 18:55:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-09-30 18:55:31 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-09-30 18:55:35 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-30 18:55:35 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-30 18:55:35 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-30 18:55:37 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-09-30 19:22:15 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-30 19:22:15 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-09-30 19:50:52 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-09-30 19:50:52 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-01 20:53:47 [warn]   WARN  [Statsig] Failed to flush events.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 20:53:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 20:53:47 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-01 20:53:54 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-01 20:53:55 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 21:51:20 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 21:51:20 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-01 21:51:32 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-01 21:51:34 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-01 23:08:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 23:08:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 23:08:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 23:08:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 23:08:49 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-01 23:08:49 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-01 23:08:49 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-01 23:08:49 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-01 23:08:49 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-01 23:09:01 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-01 23:09:02 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 18:54:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 18:54:26 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 18:54:29 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-02 18:54:31 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-02 21:47:41 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-02 21:47:41 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-02 21:48:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 21:48:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 21:48:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 21:48:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 21:48:57 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 21:48:57 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 21:48:57 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 21:48:57 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 21:50:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 21:50:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 21:50:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 21:50:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 21:50:14 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 21:50:14 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 21:50:14 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 21:50:14 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 21:50:53 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 21:50:53 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 21:50:53 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 21:50:53 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 21:50:54 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 21:50:54 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 21:50:54 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 21:51:35 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 21:51:35 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 21:51:35 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 21:51:35 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 21:51:35 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 21:51:35 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 21:51:35 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 21:51:35 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 21:52:08 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 21:52:08 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 21:52:08 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 21:52:08 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 21:52:08 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:21:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:21:36 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 22:21:39 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 22:21:39 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 22:21:39 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 22:22:25 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:22:25 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:22:25 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:22:25 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:22:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:22:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:22:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:22:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:22:26 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 22:22:26 [error]  ERROR  [Statsig] Failed to parse data
+2025-10-02 22:22:26 [error]  ERROR  [Statsig] StatsigUser not found. You may be using an older server SDK version. Please upgrade your SDK or use setDataLegacy.
+2025-10-02 22:22:26 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'.
+2025-10-02 22:32:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-02 22:32:36 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-02 22:32:39 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-02 22:32:41 [error] Potential permissions policy violation: payment is not allowed in this document.
+2025-10-06 14:26:02 [error] Access to XMLHttpRequest at 'https://api.honeycomb.io/v1/traces' from origin 'https://claude.ai' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2025-10-07 23:47:42 [error] Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'call')
+2025-10-07 23:47:43 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-07 23:47:43 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-07 23:47:43 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-07 23:47:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:47:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-07 23:50:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 00:13:18 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-08 00:13:18 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-08 20:51:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 18:56:18 [warn]   WARN  [Statsig] Failed to flush events.
+2025-10-09 18:56:18 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 18:56:19 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 18:56:19 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-09 20:06:47 [warn]   WARN  [Statsig] Failed to flush events.
+2025-10-09 20:06:47 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 20:06:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 20:06:48 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-09 22:32:17 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-09 22:32:17 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-09 22:32:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 22:32:45 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-09 22:32:45 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-09 22:32:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 22:32:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:40 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:00:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:01:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-09 23:05:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:05:38 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-10 11:05:38 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-10 11:06:07 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-10 11:06:07 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-10 11:06:07 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-10 11:06:08 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:12 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:12 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:12 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:12 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-10 11:06:16 [error] ResizeObserver loop completed with undelivered notifications.

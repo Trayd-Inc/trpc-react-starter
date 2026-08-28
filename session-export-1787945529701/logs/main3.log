@@ -1,0 +1,1535 @@
+2026-08-07 15:13:57 [info] [growthbook] next refresh in 60 min
+2026-08-07 15:13:57 [info] [CCD] Initialized with version 2.1.222
+2026-08-07 15:13:58 [info] [updater] Version changed since last launch: 1.24012.9 → 1.26832.0
+2026-08-07 15:13:58 [info] [CCD-autoupdate] Poll loop started (flag-gated)
+2026-08-07 15:13:58 [info] [compliance] coworkHipaaRestricted at app-ready: unrestricted
+2026-08-07 15:13:58 [info] [account] Account details not yet available, waiting for IPC...
+2026-08-07 15:13:58 [info] [browser-live-preview] initialized (passive tap)
+2026-08-07 15:13:58 [info] [cu-live-preview] initialized
+2026-08-07 15:13:58 [info] [CoworkFilePreview] Protocol handler registered
+2026-08-07 15:13:58 [info] [SessionMedia] claude-media:// protocol registered
+2026-08-07 15:13:58 [info] [cu-side-panel] initialized
+2026-08-07 15:13:58 [info] [cu-esc] initialized
+2026-08-07 15:13:58 [info] [cu-app-indicator] initialized
+2026-08-07 15:13:58 [info] [cu-glow] initialized
+2026-08-07 15:13:58 [info] [keep-awake] started (id=0, first claim=keepAwakeEnabled)
+2026-08-07 15:13:58 [info] [wake-scheduler] registered claim id=scheduled-tasks
+2026-08-07 15:13:58 [info] [Simulator] claude-simulator:// protocol registered
+2026-08-07 15:13:58 [info] [remoteMarketplaceMigration] marketplace_migration.invoked
+2026-08-07 15:13:58 [info] [remoteMarketplaceMigration] marketplace_migration.skip_sentinel_set
+2026-08-07 15:13:58 [info] [remoteUploadsMigration] upload_migration.invoked
+2026-08-07 15:13:58 [info] NotificationService initialized with UNUserNotificationCenter (macOS)
+2026-08-07 15:13:58 [info] [updater] Previous update install succeeded (1.24012.9 -> 1.26832.0)
+2026-08-07 15:13:58 [info] [updater] App is installed, enabling initial check and auto-updates
+2026-08-07 15:13:58 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 15:13:58 [info] [Chrome Extension MCP] Installed native host manifest for Chrome at <home>/Library/Application <blob>.anthropic.claude_browser_extension.json
+2026-08-07 15:13:58 [info] [Chrome Extension MCP] Native host sync complete
+2026-08-07 15:13:58 [info] [Chrome Extension MCP] Watching Chrome for extension changes
+2026-08-07 15:13:58 [info] [Chrome Extension MCP] Watching Edge for extension changes
+2026-08-07 15:13:58 [info] [claude-in-chrome] MCP server registered
+2026-08-07 15:13:59 [info] [growthbook] loaded 247 features (247 changed)
+2026-08-07 15:13:59 [info] [WarmLifecycle:cowork] Initialized (arm=always)
+2026-08-07 15:13:59 [info] [cu-teach] controller initialized
+2026-08-07 15:13:59 [info] [cu-notifications] listeners registered
+2026-08-07 15:13:59 [info] [outbound-ccr] started
+2026-08-07 15:13:59 [info] [chicago] GrowthBook chicago_config: raw={"batchOnly":false,"clipboardPasteMultiline":true,"coordinateMode":"pixels","dispatchCuGrantTtlMs":1800000,"enabled":true,"hideBeforeAction":true,"mouseAnimation":true,"pixelValidation":false,"screenshotFilter":true,"watchRecordEnabled":true} → enabled=true subGates={"pixelValidation":false,"clipboardPasteMultiline":true,"mouseAnimation":true,"hideBeforeAction":true,"autoTargetDisplay":true,"clipboardGuard":true,"maskFailClosed":true} coordMode=pixels dispatchTtlMs=1800000 appScoped=false
+2026-08-07 15:13:59 [info] [remoteUploadsMigration] upload_migration.gate_check gate=claudeai_cowork_backend_marketplaces value=true
+2026-08-07 15:13:59 [info] [watch-record] controller initialized
+2026-08-07 15:14:00 [warn] [event-loop-stall] main process blocked for 726ms (task webrequest:before-send-headers=0ms, total 1, cumulative 726ms, rss 276MB)
+2026-08-07 15:14:00 [info] [process-memory] trigger=stall tree_rss_sum=686MB electron(6)=597MB children(5)=89MB top=[electron_main:78575:276MB electron_renderer:78652:95MB electron_renderer:78590:82MB descendant:78660:77MB electron_gpu:78579:55MB] sys_free=5246MB/36864MB sys_free_raw=65MB
+2026-08-07 15:14:00 [info] [CCD] Resolved 27 login-shell env vars
+2026-08-07 15:14:00 [info] LocalAgentModeSessions.getDefaultWorkspaceFolders: 0 folders
+2026-08-07 15:14:00 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 15:14:00 [info] Loaded https://claude.ai (web commit <blob>, desktop commit <blob>)
+2026-08-07 15:14:00 [info] [growthbook] refreshing for account change
+2026-08-07 15:14:00 [info] claude.ai account details provided
+2026-08-07 15:14:00 [info] claude.ai account active and logged in
+2026-08-07 15:14:00 [info] [account] Account details received via IPC
+2026-08-07 15:14:00 [info] [sessions-bridge] account-change reevaluate: <none> → be178002-0d99-4029-b73b-e0e2e8bc5b03:a10d29c9-388b-416e-8594-29b43cb5ee5e
+2026-08-07 15:14:00 [info] using oauth config {
+  apiHost: 'https://api.anthropic.com',
+  clientId: '9d1c250a-e61b-44d9-88ed-5944d1962f5e',
+  redirectUri: 'https://console.anthropic.com/oauth/code/callback',
+  scope: 'user:inference user:file_upload user:profile',
+  domain: '.claude.ai'
+}
+2026-08-07 15:14:00 [info] Trying to load oauth token cache
+2026-08-07 15:14:00 [info] [RemotePluginManager] Starting periodic sync (interval: 1200000ms)
+2026-08-07 15:14:00 [info] [RemotePluginManager] Sync already in progress, waiting...
+2026-08-07 15:14:00 [info] [LocalAgentModeSessionManager] Initialization succeeded — accountId=a10d29c9-388b-416e-8594-29b43cb5ee5e, orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03, existingSessions=0
+2026-08-07 15:14:00 [info] [oauth] token cache location: <home>/Library/Application Support/Claude/config.json
+2026-08-07 15:14:00 [info] [oauth] loaded token cache from disk with 5 entries: [
+  'a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:profile user:sessions:claude_code',
+  '9d1c250a-e61b-44d9-88ed-5944d1962f5e:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:file_upload user:profile',
+  'a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:file_upload user:profile',
+  '89355bc3-cbfd-4382-905b-976645cad410:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:office',
+  '89355bc3-cbfd-4382-905b-976645cad410:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference',
+  [length]: 5
+]
+2026-08-07 15:14:00 [info] [WarmLifecycle:cowork] Destroyed
+2026-08-07 15:14:00 [info] [ScheduledTasks] Reset
+2026-08-07 15:14:00 [info] [RemotePluginManager] Starting periodic sync (interval: 1200000ms)
+2026-08-07 15:14:00 [info] [RemotePluginManager] Sync already in progress, waiting...
+2026-08-07 15:14:00 [info] [remoteUploadsMigration] upload_migration.paths_resolved marketplacesDir=<home>/Library/Application Support/Claude/local-agent-mode-sessions/a10d29c9-388b-416e-8594-29b43cb5ee5e/be178002-0d99-4029-b73b-e0e2e8bc5b03/cowork_plugins/marketplaces
+2026-08-07 15:14:00 [info] [remoteUploadsMigration] upload_migration.skip_sentinel_set key=<blob>
+2026-08-07 15:14:00 [info] [WarmLifecycle:session] Initialized (arm=when-hidden)
+2026-08-07 15:14:00 [info] [WarmLifecycle:preview] Initialized (arm=when-hidden)
+2026-08-07 15:14:00 [info] [cliPluginBridge] registered
+2026-08-07 15:14:00 [info] [LocalSessionManager] Initialization succeeded — accountId=a10d29c9-388b-416e-8594-29b43cb5ee5e, orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03, existingSessions=0
+2026-08-07 15:14:00 [info] [CCDScheduledTasks] Reset
+2026-08-07 15:14:01 [info] [LocalAgentModeSessionManager] Org changed from be178002-0d99-4029-b73b-e0e2e8bc5b03 to be178002-0d99-4029-b73b-e0e2e8bc5b03, reinitializing sessions
+2026-08-07 15:14:01 [info] [oauth] looking up token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03, cacheKey=9d1c250a-e61b-44d9-88ed-5944d1962f5e:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:file_upload user:profile
+2026-08-07 15:14:01 [info] [oauth] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [Spaces] Loaded 2 spaces for a10d29c9-388b-416e-8594-29b43cb5ee5e/be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [sessions-bridge] Initializing bridge { oauthEnv: 'production', apiHost: 'https://api.anthropic.com', orgUuid: 'be178002-0d99-4029-b73b-e0e2e8bc5b03' }
+2026-08-07 15:14:01 [info] [CCD] Downloading bundle from https://downloads.claude.ai/claude-code-releases/2.1.222/darwin-arm64/claude.app.tar.zst
+2026-08-07 15:14:01 [info] [download:1] Starting download from https://downloads.claude.ai/claude-code-releases/2.1.222/darwin-arm64/claude.app.tar.zst
+2026-08-07 15:14:01 [info] [my-access] out-of-band refetch requested
+2026-08-07 15:14:01 [info] Starting periodic extension update checks (interval: 21600000ms)
+2026-08-07 15:14:01 [info] Starting blocklist update checks. Initial check will be triggered on first ConnectToServer.
+2026-08-07 15:14:01 [info] [download:2] Starting download from https://downloads.claude.<blob>.zst
+2026-08-07 15:14:01 [info] [sessions-bridge] Registering environment (reusing env_01VWstQNkVEDSvEexPBqzoGS)...
+2026-08-07 15:14:01 [info] [sessions-api] POST /v1/environments/bridge (reconnect=env_01VWstQNkVEDSvEexPBqzoGS)
+2026-08-07 15:14:01 [info] [oauth-v2] loaded token cache with 3 entries
+2026-08-07 15:14:01 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:profile user:sessions:claude_code
+2026-08-07 15:14:01 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [startup-perf] {
+  main_imports_loaded_ms: 291,
+  app_ready_ms: 389,
+  window_created_ms: 716,
+  window_did_finish_load_ms: 1326,
+  main_view_dom_ready_ms: 3192,
+  is_first_run: false,
+  spa_ttfb_ms: 604,
+  spa_dcl_ms: 2452,
+  spa_nav_transfer_bytes: 14298,
+  spa_resource_count: 81,
+  spa_resource_network_count: 40,
+  spa_resource_cache_count: 10,
+  spa_resource_opaque_count: 31,
+  spa_transfer_bytes: 3194622,
+  spa_encoded_bytes: 3564245
+}
+2026-08-07 15:14:01 [info] Filtering out deleted folder from session <blob>: <home>/Documents/github/interview-prep/companies/avantos
+2026-08-07 15:14:01 [info] Loaded 76 persisted sessions from <home>/Library/Application Support/Claude/claude-code-sessions/a10d29c9-388b-416e-8594-29b43cb5ee5e/be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [SkillsPlugin] Starting periodic sync (interval: 1200000ms)
+2026-08-07 15:14:01 [info] [SkillsPlugin] Starting skills sync
+2026-08-07 15:14:01 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=9d1c250a-e61b-44d9-88ed-5944d1962f5e:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:file_upload user:profile user:sessions:claude_code
+2026-08-07 15:14:01 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] MCP Server connection requested for: claude-in-chrome
+2026-08-07 15:14:01 [info] Running initial blocklist check triggered by ConnectToServer
+2026-08-07 15:14:01 [info] MCP Server connection requested for: mcp-registry
+2026-08-07 15:14:01 [info] [CCDScheduledTasks] Initialized { accountId: 'a10d29c9-388b-416e-8594-29b43cb5ee5e', orgId: 'be178002-0d99-4029-b73b-e0e2e8bc5b03' }
+2026-08-07 15:14:01 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 15:14:01 [info] [growthbook] refreshing for account change
+2026-08-07 15:14:01 [info] [growthbook] next refresh in 60 min
+2026-08-07 15:14:01 [info] Loaded 94 persisted sessions from <home>/Library/Application Support/Claude/local-agent-mode-sessions/a10d29c9-388b-416e-8594-29b43cb5ee5e/be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [LocalAgentModeSessionManager] Scheduled tasks service initialized
+2026-08-07 15:14:01 [info] [LocalAgentModeSessionManager] Initialization succeeded — accountId=a10d29c9-388b-416e-8594-29b43cb5ee5e, orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03, existingSessions=94
+2026-08-07 15:14:01 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/be178002-0d99-4029-b73b-e0e2e8bc5b03/dxt/blocklist with 0 entries
+2026-08-07 15:14:01 [info] Organization allowlist enabled: false
+2026-08-07 15:14:01 [info] Updated allowlist enabled state for org be178002-0d99-4029-b73b-e0e2e8bc5b03: false
+2026-08-07 15:14:01 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 15:14:01 [info] [ScheduledTasks] Initialized { accountId: 'a10d29c9-388b-416e-8594-29b43cb5ee5e', orgId: 'be178002-0d99-4029-b73b-e0e2e8bc5b03' }
+2026-08-07 15:14:01 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] Saved 1 blocklists with 0 entries
+2026-08-07 15:14:01 [info] Successfully updated blocklist
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] Checking 0 extensions via can_install API using stored metadata
+2026-08-07 15:14:01 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] Filtering out deleted folder from session <blob>: <home>/Documents/github/interview-prep/companies/avantos
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] [Restore] Skipping <blob> — live session already in memory
+2026-08-07 15:14:01 [info] Loaded 0 persisted sessions from <home>/Library/Application Support/Claude/local-agent-mode-sessions/a10d29c9-388b-416e-8594-29b43cb5ee5e/be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [warn] [ScheduledTasks] Already initialized
+2026-08-07 15:14:01 [info] [LocalAgentModeSessionManager] Scheduled tasks service initialized
+2026-08-07 15:14:01 [info] [Coder] coder CLI not found on augmented PATH; disabling discovery for this process
+2026-08-07 15:14:01 [info] [Coder] discovered 0 workspace SSH config(s)
+2026-08-07 15:14:01 [info] [remote-tools-device] init: manta=off shrimp=on device=mac
+2026-08-07 15:14:01 [info] Organization allowlist enabled: false
+2026-08-07 15:14:01 [info] Updated allowlist enabled state for org be178002-0d99-4029-b73b-e0e2e8bc5b03: false
+2026-08-07 15:14:01 [info] [growthbook] loaded 247 features (0 changed)
+2026-08-07 15:14:01 [info] [EventLogging] Flushing 50 events
+2026-08-07 15:14:01 [info] [growthbook] next refresh in 60 min
+2026-08-07 15:14:01 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 15:14:01 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 15:14:01 [info] [localMcpBridge] no stdio servers connected
+2026-08-07 15:14:01 [info] [remoteGrandPrix] announcing 5 credential tool(s)
+2026-08-07 15:14:01 [info] [remote-tools-device] connecting DO bridge with: get_device_info, device_list_dir, device_stage_files, device_commit_files, list_artifacts, create_artifact, update_artifact, device_request_folder_access, device_bash, computer_resolve_access, computer_request_access, computer_release_lock, computer_screenshot, computer_zoom, computer_left_click, computer_double_click, computer_triple_click, computer_right_click, computer_middle_click, computer_type, computer_key, computer_scroll, computer_left_click_drag, computer_mouse_move, computer_open_application, computer_switch_display, computer_list_granted_applications, computer_read_clipboard, computer_write_clipboard, computer_wait, computer_cursor_position, computer_hold_key, computer_left_mouse_down, computer_left_mouse_up, computer_batch, project_memory_read, project_memory_write (+5 grand-prix, +0 local-mcp, +0 direct-mcp)
+2026-08-07 15:14:01 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:14:01 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 15:14:01 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/be178002-0d99-4029-b73b-e0e2e8bc5b03/dxt/blocklist with 0 entries
+2026-08-07 15:14:01 [info] Saved 1 blocklists with 0 entries
+2026-08-07 15:14:01 [info] Successfully updated blocklist
+2026-08-07 15:14:01 [info] Checking 0 extensions via can_install API using stored metadata
+2026-08-07 15:14:01 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2026-08-07 15:14:01 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 15:14:01 [info] [SkillsPlugin] Found 6 enabled skills
+2026-08-07 15:14:01 [info] [SkillsPlugin] Delta: 0 to download, 0 to remove
+2026-08-07 15:14:01 [info] [SkillsPlugin] Sync complete: 0 downloaded, 0 failed, 0 removed, 0 orphans cleaned
+2026-08-07 15:14:01 [info] [download:3] Starting download from https://downloads.claude.<blob>.zst
+2026-08-07 15:14:01 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:14:01 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [sessions-api] Registered environment: env_01VWstQNkVEDSvEexPBqzoGS
+2026-08-07 15:14:01 [info] [sessions-bridge] Environment registered: env_01VWstQNkVEDSvEexPBqzoGS
+2026-08-07 15:14:01 [info] [sessions-bridge] Reconnecting persisted session cse_01XW9fvDo1i1BYaXaTMe9oFh
+2026-08-07 15:14:01 [info] [sessions-api] Reconnecting session cse_01XW9fvDo1i1BYaXaTMe9oFh to environment env_01VWstQNkVEDSvEexPBqzoGS
+2026-08-07 15:14:01 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:inference user:profile user:sessions:claude_code
+2026-08-07 15:14:01 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:14:01 [info] [remote-tools-device] authenticated
+2026-08-07 15:14:02 [info] LocalAgentModeSessions.getSupportedCommands: sessionId=<redacted> cwd=undefined
+2026-08-07 15:14:02 [info] [ScheduledTasks] Renderer listener ready
+2026-08-07 15:14:02 [info] [CCDScheduledTasks] Renderer listener ready
+2026-08-07 15:14:02 [info] git-lfs not on PATH — disabling LFS filter for git operations (pointer files only)
+2026-08-07 15:14:03 [info] [sessions-bridge] Session cse_01XW9fvDo1i1BYaXaTMe9oFh reconnected successfully
+2026-08-07 15:14:03 [info] [wake-scheduler] registered claim id=bridge-poll
+2026-08-07 15:14:03 [warn] [device-registry] enclave sign failed: [Error: hardwareKey: SecKeyCreateSignature failed: The operation couldn’t be completed. (OSStatus error -25308.)] {
+  code: 'GenericFailure'
+}
+2026-08-07 15:14:03 [warn] Blocked permission check {
+  permission: 'background-sync',
+  requestingOrigin: 'https://a.claude.ai/',
+  requestingUrl: 'https://a.claude.ai/isolated-segment.html?v=45a7dbbdb1',
+  isMainFrame: false,
+  topFrameUrl: 'https://claude.ai/new'
+}
+2026-08-07 15:14:03 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 15:14:03 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 15:14:03 [info] [sessions-api] Poll received work: id=cse_01XW9fvDo1i1BYaXaTMe9oFh type=session sessionId=<redacted>
+2026-08-07 15:14:03 [info] [sessions-bridge] Handling session work { sessionId: '<redacted>', workId: 'cse_01XW9fvDo1i1BYaXaTMe9oFh' }
+2026-08-07 15:14:03 [info] [sessions-bridge] Connecting transport for session cse_01XW9fvDo1i1BYaXaTMe9oFh
+2026-08-07 15:14:03 [info] [transport:bridge] gate on — using SDK adapter for session cse_01XW9fvDo1i1BYaXaTMe9oFh
+2026-08-07 15:14:03 [info] [transport:sdk] attaching SDK bridge session cse_01XW9fvDo1i1BYaXaTMe9oFh (apiBaseUrl=https://api.anthropic.com)
+2026-08-07 15:14:04 [info] [transport:sdk] attached; handle ready for writes (sessionId=<redacted>
+2026-08-07 15:14:04 [info] [sessions-api] Acknowledging work cse_01XW9fvDo1i1BYaXaTMe9oFh for environment env_01VWstQNkVEDSvEexPBqzoGS
+2026-08-07 15:14:04 [info] [sessions-bridge] Scheduled session_ingress_token refresh for cse_01XW9fvDo1i1BYaXaTMe9oFh in 28499s (exp=2026-08-08T03:14:03.000Z)
+2026-08-07 15:14:04 [info] [sessions-bridge] Session work received, waiting for user message via transport { sessionId: '<redacted>', workId: 'cse_01XW9fvDo1i1BYaXaTMe9oFh' }
+2026-08-07 15:14:04 [info] [remote-tools-device] device registered — draining to refresh row PK
+2026-08-07 15:14:04 [info] [remote-tools-device] rotating (drain_wait_ms=0 inflight=0)
+2026-08-07 15:14:04 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:14:04 [info] [CCD] Downloaded 54479945 bytes
+2026-08-07 15:14:04 [info] [CCD] Bundle verified (expected size: 54479945)
+2026-08-07 15:21:02 [warn] [event-loop-stall] main process blocked for 417354ms [likely sleep: duration_heuristic] (task WindowManager.RegisterWindow=0ms, total 1, cumulative 726ms, rss 467MB)
+2026-08-07 15:21:02 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:21:02 [warn] [buddy-ble] mainView not ready: Timed out waiting for mainView to become ready
+2026-08-07 15:21:02 [info] [buddy] bridge started
+2026-08-07 15:21:02 [info] [EventLogging] Flushing 27 events
+2026-08-07 15:21:02 [info] [process-memory] trigger=interval tree_rss_sum=1080MB electron(7)=1077MB children(2)=3MB top=[electron_main:78575:466MB electron_renderer:78652:363MB electron_renderer:78590:75MB electron_gpu:78579:55MB electron_utility:78581:50MB] sys_free=5781MB/36864MB sys_free_raw=110MB
+2026-08-07 15:21:02 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:21:02 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:21:03 [info] [CCD] Installed bundle at <home>/Library/Application Support/Claude/claude-code/2.1.222
+2026-08-07 15:21:03 [info] [CCD] Removing old version: 2.1.219
+2026-08-07 15:21:03 [info] [remote-tools-device] authenticated
+2026-08-07 15:25:09 [warn] [event-loop-stall] main process blocked for 234531ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 384MB)
+2026-08-07 15:25:09 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 15:25:09 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:25:09 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 15:25:09 [info] [EventLogging] Flushing 6 events
+2026-08-07 15:25:09 [info] [updater] Checking for updates
+2026-08-07 15:25:09 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 15:25:09 [info] [process-memory] trigger=interval tree_rss_sum=1001MB electron(7)=998MB children(2)=3MB top=[electron_main:78575:384MB electron_renderer:78652:360MB electron_renderer:78590:75MB electron_gpu:78579:70MB electron_utility:78581:50MB] sys_free=5525MB/36864MB sys_free_raw=218MB
+2026-08-07 15:25:10 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:25:10 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:25:10 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:25:10 [info] [remote-tools-device] authenticated
+2026-08-07 15:27:30 [warn] [event-loop-stall] main process blocked for 121457ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 390MB)
+2026-08-07 15:27:30 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 15:27:30 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:27:30 [info] [EventLogging] Flushing 7 events
+2026-08-07 15:27:31 [info] [process-memory] trigger=interval tree_rss_sum=995MB electron(7)=992MB children(2)=3MB top=[electron_main:78575:390MB electron_renderer:78652:345MB electron_renderer:78590:79MB electron_gpu:78579:70MB electron_utility:78581:51MB] sys_free=4925MB/36864MB sys_free_raw=59MB
+2026-08-07 15:27:31 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:27:32 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:27:32 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:27:32 [info] [remote-tools-device] authenticated
+2026-08-07 15:28:03 [warn] [event-loop-stall] main process blocked for 22882ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 318MB)
+2026-08-07 15:28:03 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 15:28:03 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:28:04 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:28:04 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:28:04 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:28:04 [info] [remote-tools-device] authenticated
+2026-08-07 15:38:40 [warn] [event-loop-stall] main process blocked for 625089ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 293MB)
+2026-08-07 15:38:40 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 15:38:40 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:38:40 [info] [EventLogging] Flushing 10 events
+2026-08-07 15:38:40 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 15:38:40 [info] [process-memory] trigger=interval tree_rss_sum=865MB electron(7)=862MB children(2)=3MB top=[electron_renderer:78652:334MB electron_main:78575:293MB electron_renderer:78590:74MB electron_gpu:78579:56MB electron_utility:78581:50MB] sys_free=4211MB/36864MB sys_free_raw=71MB
+2026-08-07 15:38:41 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 15:38:41 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 15:38:41 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 15:38:41 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:38:41 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:38:41 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:38:42 [info] [remote-tools-device] authenticated
+2026-08-07 15:54:55 [warn] [event-loop-stall] main process blocked for 960037ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 285MB)
+2026-08-07 15:54:55 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 15:54:55 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 15:54:55 [info] [EventLogging] Flushing 5 events
+2026-08-07 15:54:55 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 15:54:55 [info] [process-memory] trigger=interval tree_rss_sum=849MB electron(7)=846MB children(2)=3MB top=[electron_renderer:78652:331MB electron_main:78575:285MB electron_renderer:78590:70MB electron_gpu:78579:55MB electron_utility:78581:49MB] sys_free=5312MB/36864MB sys_free_raw=100MB
+2026-08-07 15:54:56 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 15:54:57 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 15:54:57 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 15:54:57 [info] [remote-tools-device] authenticated
+2026-08-07 15:55:15 [warn] [event-loop-stall] main process blocked for 14523ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 288MB)
+2026-08-07 16:09:31 [warn] [event-loop-stall] main process blocked for 844756ms [likely sleep: duration_heuristic] (task webrequest:before-send-headers=0ms, total 1, cumulative 726ms, rss 241MB)
+2026-08-07 16:09:31 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:09:31 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:09:31 [info] [EventLogging] Flushing 6 events
+2026-08-07 16:09:31 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 16:09:31 [info] [process-memory] trigger=interval tree_rss_sum=729MB electron(7)=726MB children(2)=3MB top=[electron_renderer:78652:256MB electron_main:78575:241MB electron_renderer:78590:70MB electron_gpu:78579:55MB electron_utility:78581:47MB] sys_free=5319MB/36864MB sys_free_raw=237MB
+2026-08-07 16:09:32 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 16:09:32 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 16:09:32 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 16:09:32 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:09:32 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:09:32 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:09:33 [info] [remote-tools-device] authenticated
+2026-08-07 16:09:46 [warn] [event-loop-stall] main process blocked for 5371ms [likely sleep: duration_heuristic] (task none, total 1, cumulative 726ms, rss 244MB)
+2026-08-07 16:10:12 [warn] [event-loop-stall] main process blocked for 3513ms (task none, total 2, cumulative 4239ms, rss 240MB)
+2026-08-07 16:10:12 [info] [process-memory] trigger=stall tree_rss_sum=676MB electron(7)=673MB children(2)=3MB top=[electron_main:78575:240MB electron_renderer:78652:211MB electron_renderer:78590:69MB electron_gpu:78579:54MB electron_utility:78581:46MB] sys_free=4646MB/36864MB sys_free_raw=190MB
+2026-08-07 16:10:25 [warn] [event-loop-stall] main process blocked for 3581ms (task none, total 3, cumulative 7820ms, rss 163MB)
+2026-08-07 16:10:25 [info] [process-memory] trigger=stall tree_rss_sum=539MB electron(7)=536MB children(2)=3MB top=[electron_renderer:78652:176MB electron_main:78575:159MB electron_renderer:78590:63MB electron_gpu:78579:46MB electron_utility:78581:42MB] sys_free=4232MB/36864MB sys_free_raw=57MB
+2026-08-07 16:10:27 [info] [process-memory] trigger=interval tree_rss_sum=474MB electron(7)=470MB children(2)=3MB top=[electron_main:78575:165MB electron_renderer:78652:103MB electron_renderer:78590:63MB electron_gpu:78579:47MB electron_utility:78581:42MB] sys_free=3988MB/36864MB sys_free_raw=52MB
+2026-08-07 16:10:32 [info] [EventLogging] Flushing 5 events
+2026-08-07 16:10:41 [warn] [event-loop-stall] main process blocked for 5197ms [likely sleep: duration_heuristic] (task none, total 3, cumulative 7820ms, rss 139MB)
+2026-08-07 16:12:50 [warn] [event-loop-stall] main process blocked for 102022ms [likely sleep: duration_heuristic] (task none, total 3, cumulative 7820ms, rss 145MB)
+2026-08-07 16:12:50 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:12:50 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:12:50 [info] [EventLogging] Flushing 4 events
+2026-08-07 16:12:51 [info] [process-memory] trigger=interval tree_rss_sum=446MB electron(7)=443MB children(2)=3MB top=[electron_main:78575:151MB electron_renderer:78652:92MB electron_renderer:78590:63MB electron_gpu:78579:47MB electron_utility:78581:40MB] sys_free=4583MB/36864MB sys_free_raw=55MB
+2026-08-07 16:12:51 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:12:51 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:12:51 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:12:52 [info] [remote-tools-device] authenticated
+2026-08-07 16:13:26 [warn] [event-loop-stall] main process blocked for 24667ms [likely sleep: duration_heuristic] (task none, total 3, cumulative 7820ms, rss 179MB)
+2026-08-07 16:13:26 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:13:26 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:13:27 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:13:27 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:13:27 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:13:27 [info] [remote-tools-device] authenticated
+2026-08-07 16:13:47 [warn] [event-loop-stall] main process blocked for 692ms (task none, total 4, cumulative 8512ms, rss 206MB)
+2026-08-07 16:13:47 [info] [process-memory] trigger=stall tree_rss_sum=606MB electron(7)=603MB children(2)=3MB top=[electron_main:78575:206MB electron_renderer:78652:184MB electron_renderer:78590:65MB electron_gpu:78579:50MB electron_utility:78581:45MB] sys_free=3813MB/36864MB sys_free_raw=78MB
+2026-08-07 16:13:51 [info] [EventLogging] Flushing 9 events
+2026-08-07 16:13:53 [info] [process-memory] trigger=interval tree_rss_sum=608MB electron(7)=605MB children(2)=3MB top=[electron_main:78575:208MB electron_renderer:78652:184MB electron_renderer:78590:65MB electron_gpu:78579:50MB electron_utility:78581:45MB] sys_free=4759MB/36864MB sys_free_raw=75MB
+2026-08-07 16:13:58 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 16:13:58 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 16:13:58 [info] [updater] Checking for updates
+2026-08-07 16:14:02 [warn] [event-loop-stall] main process blocked for 3483ms (task none, total 5, cumulative 11995ms, rss 209MB)
+2026-08-07 16:14:03 [info] [process-memory] trigger=stall tree_rss_sum=639MB electron(7)=636MB children(2)=3MB top=[electron_renderer:78652:215MB electron_main:78575:209MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=4758MB/36864MB sys_free_raw=88MB
+2026-08-07 16:14:03 [info] [growthbook] loaded 248 features (2 changed)
+2026-08-07 16:14:03 [info] [growthbook] next refresh in 60 min
+2026-08-07 16:14:05 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 16:14:05 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 16:14:15 [warn] [event-loop-stall] main process blocked for 4630ms (task none, total 6, cumulative 16625ms, rss 243MB)
+2026-08-07 16:14:15 [info] [process-memory] trigger=stall tree_rss_sum=667MB electron(7)=664MB children(2)=3MB top=[electron_main:78575:243MB electron_renderer:78652:216MB electron_renderer:78590:63MB electron_gpu:78579:48MB electron_utility:78581:44MB] sys_free=4701MB/36864MB sys_free_raw=65MB
+2026-08-07 16:22:02 [warn] [event-loop-stall] main process blocked for 458694ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 240MB)
+2026-08-07 16:22:02 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:22:02 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:22:02 [info] [EventLogging] Flushing 8 events
+2026-08-07 16:22:03 [info] [process-memory] trigger=interval tree_rss_sum=658MB electron(7)=654MB children(2)=3MB top=[electron_main:78575:240MB electron_renderer:78652:209MB electron_renderer:78590:63MB electron_gpu:78579:47MB electron_utility:78581:44MB] sys_free=4672MB/36864MB sys_free_raw=63MB
+2026-08-07 16:22:03 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:22:03 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:22:03 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:22:04 [info] [remote-tools-device] authenticated
+2026-08-07 16:23:01 [info] [process-memory] trigger=interval tree_rss_sum=611MB electron(7)=608MB children(2)=3MB top=[electron_main:78575:203MB electron_renderer:78652:195MB electron_renderer:78590:64MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=3588MB/36864MB sys_free_raw=89MB
+2026-08-07 16:23:03 [info] [EventLogging] Flushing 2 events
+2026-08-07 16:24:04 [info] [process-memory] trigger=interval tree_rss_sum=498MB electron(7)=495MB children(2)=3MB top=[electron_main:78575:179MB electron_renderer:78652:116MB electron_renderer:78590:63MB electron_gpu:78579:47MB electron_utility:78581:40MB] sys_free=4475MB/36864MB sys_free_raw=67MB
+2026-08-07 16:24:55 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 16:25:01 [info] [process-memory] trigger=interval tree_rss_sum=612MB electron(7)=609MB children(2)=3MB top=[electron_main:78575:206MB electron_renderer:78652:194MB electron_renderer:78590:64MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=4569MB/36864MB sys_free_raw=162MB
+2026-08-07 16:25:23 [warn] [event-loop-stall] main process blocked for 18312ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 209MB)
+2026-08-07 16:32:11 [warn] [event-loop-stall] main process blocked for 384543ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 207MB)
+2026-08-07 16:32:11 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:32:11 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:32:12 [info] [EventLogging] Flushing 4 events
+2026-08-07 16:32:12 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 4691127ms)
+2026-08-07 16:32:12 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 16:32:12 [info] [process-memory] trigger=interval tree_rss_sum=587MB electron(7)=584MB children(2)=3MB top=[electron_main:78575:207MB electron_renderer:78652:165MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=4653MB/36864MB sys_free_raw=66MB
+2026-08-07 16:32:12 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 16:32:12 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 16:32:12 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 16:32:12 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 16:32:12 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:32:13 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:32:13 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:32:13 [info] [remote-tools-device] authenticated
+2026-08-07 16:40:32 [warn] [event-loop-stall] main process blocked for 490959ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 204MB)
+2026-08-07 16:40:32 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:40:32 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:40:32 [info] [EventLogging] Flushing 6 events
+2026-08-07 16:40:32 [info] [process-memory] trigger=interval tree_rss_sum=563MB electron(7)=560MB children(2)=3MB top=[electron_main:78575:204MB electron_renderer:78652:147MB electron_renderer:78590:65MB electron_gpu:78579:48MB electron_utility:78581:44MB] sys_free=4716MB/36864MB sys_free_raw=223MB
+2026-08-07 16:40:33 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:40:33 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:40:33 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:40:33 [info] [remote-tools-device] authenticated
+2026-08-07 16:41:04 [warn] [event-loop-stall] main process blocked for 16590ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 206MB)
+2026-08-07 16:41:39 [warn] [event-loop-stall] main process blocked for 27392ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 205MB)
+2026-08-07 16:41:39 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:41:39 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:41:40 [info] [EventLogging] Flushing 6 events
+2026-08-07 16:41:40 [info] [process-memory] trigger=interval tree_rss_sum=577MB electron(7)=574MB children(2)=3MB top=[electron_main:78575:205MB electron_renderer:78652:157MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=3965MB/36864MB sys_free_raw=78MB
+2026-08-07 16:41:40 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:41:41 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:41:41 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:41:41 [info] [remote-tools-device] authenticated
+2026-08-07 16:44:59 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:44:59 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:44:59 [warn] [event-loop-stall] main process blocked for 189089ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 210MB)
+2026-08-07 16:44:59 [info] [EventLogging] Flushing 5 events
+2026-08-07 16:44:59 [info] [process-memory] trigger=interval tree_rss_sum=583MB electron(7)=580MB children(2)=3MB top=[electron_main:78575:210MB electron_renderer:78652:159MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=4513MB/36864MB sys_free_raw=73MB
+2026-08-07 16:45:00 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:45:00 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:45:00 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:45:00 [info] [remote-tools-device] authenticated
+2026-08-07 16:46:01 [warn] [event-loop-stall] main process blocked for 53137ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 210MB)
+2026-08-07 16:46:01 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:46:01 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:46:01 [info] [EventLogging] Flushing 5 events
+2026-08-07 16:46:02 [info] [process-memory] trigger=interval tree_rss_sum=619MB electron(7)=616MB children(2)=3MB top=[electron_main:78575:210MB electron_renderer:78652:195MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=4475MB/36864MB sys_free_raw=65MB
+2026-08-07 16:46:02 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:46:04 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:46:04 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:46:04 [info] [remote-tools-device] authenticated
+2026-08-07 16:59:16 [warn] [event-loop-stall] main process blocked for 785092ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 209MB)
+2026-08-07 16:59:16 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 16:59:16 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 16:59:16 [info] [EventLogging] Flushing 5 events
+2026-08-07 16:59:16 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 16:59:16 [info] [process-memory] trigger=interval tree_rss_sum=618MB electron(7)=615MB children(2)=3MB top=[electron_main:78575:209MB electron_renderer:78652:197MB electron_renderer:78590:65MB electron_gpu:78579:47MB electron_utility:78581:45MB] sys_free=4590MB/36864MB sys_free_raw=77MB
+2026-08-07 16:59:16 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 16:59:17 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 16:59:17 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 16:59:17 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 16:59:17 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 16:59:17 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 16:59:17 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 16:59:17 [info] [remote-tools-device] authenticated
+2026-08-07 16:59:47 [warn] [event-loop-stall] main process blocked for 10057ms [likely sleep: duration_heuristic] (task none, total 6, cumulative 16625ms, rss 215MB)
+2026-08-07 16:59:58 [warn] [event-loop-stall] main process blocked for 735ms (task none, total 7, cumulative 17360ms, rss 214MB)
+2026-08-07 16:59:58 [info] [process-memory] trigger=stall tree_rss_sum=627MB electron(7)=624MB children(2)=3MB top=[electron_main:78575:214MB electron_renderer:78652:198MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=4733MB/36864MB sys_free_raw=69MB
+2026-08-07 17:00:29 [warn] [event-loop-stall] main process blocked for 19091ms [likely sleep: duration_heuristic] (task none, total 7, cumulative 17360ms, rss 211MB)
+2026-08-07 17:00:30 [info] [EventLogging] Flushing 5 events
+2026-08-07 17:00:30 [info] [process-memory] trigger=interval tree_rss_sum=625MB electron(7)=622MB children(2)=3MB top=[electron_main:78575:211MB electron_renderer:78652:201MB electron_renderer:78590:63MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=4495MB/36864MB sys_free_raw=69MB
+2026-08-07 17:03:53 [warn] [event-loop-stall] main process blocked for 185904ms [likely sleep: duration_heuristic] (task none, total 7, cumulative 17360ms, rss 200MB)
+2026-08-07 17:03:53 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:03:53 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:03:53 [info] [process-memory] trigger=interval tree_rss_sum=602MB electron(7)=599MB children(2)=3MB top=[electron_main:78575:200MB electron_renderer:78652:188MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=4475MB/36864MB sys_free_raw=57MB
+2026-08-07 17:03:54 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:03:54 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:03:54 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:03:54 [info] [remote-tools-device] authenticated
+2026-08-07 17:04:19 [warn] [event-loop-stall] main process blocked for 10077ms [likely sleep: duration_heuristic] (task webrequest:before-send-headers=0ms, total 7, cumulative 17360ms, rss 208MB)
+2026-08-07 17:07:41 [warn] [event-loop-stall] main process blocked for 183888ms [likely sleep: duration_heuristic] (task none, total 7, cumulative 17360ms, rss 205MB)
+2026-08-07 17:07:41 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:07:41 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:07:41 [info] [EventLogging] Flushing 9 events
+2026-08-07 17:07:41 [info] [process-memory] trigger=interval tree_rss_sum=603MB electron(7)=600MB children(2)=3MB top=[electron_main:78575:205MB electron_renderer:78652:183MB electron_renderer:78590:65MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=5396MB/36864MB sys_free_raw=377MB
+2026-08-07 17:07:42 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:07:42 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:07:42 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:07:42 [info] [remote-tools-device] authenticated
+2026-08-07 17:08:12 [warn] [event-loop-stall] main process blocked for 19473ms [likely sleep: duration_heuristic] (task none, total 7, cumulative 17360ms, rss 250MB)
+2026-08-07 17:08:12 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:08:12 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:08:13 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:08:13 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:08:13 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:08:13 [info] [remote-tools-device] authenticated
+2026-08-07 17:08:24 [warn] [event-loop-stall] main process blocked for 4454ms (task none, total 8, cumulative 21814ms, rss 253MB)
+2026-08-07 17:08:24 [info] [process-memory] trigger=stall tree_rss_sum=666MB electron(7)=663MB children(2)=3MB top=[electron_main:78575:253MB electron_renderer:78652:200MB electron_renderer:78590:63MB electron_gpu:78579:49MB electron_utility:78581:45MB] sys_free=5036MB/36864MB sys_free_raw=165MB
+2026-08-07 17:08:41 [warn] [event-loop-stall] main process blocked for 4406ms (task none, total 9, cumulative 26220ms, rss 253MB)
+2026-08-07 17:08:41 [info] [process-memory] trigger=stall tree_rss_sum=666MB electron(7)=662MB children(2)=3MB top=[electron_main:78575:253MB electron_renderer:78652:199MB electron_renderer:78590:63MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=5032MB/36864MB sys_free_raw=145MB
+2026-08-07 17:08:42 [info] [EventLogging] Flushing 9 events
+2026-08-07 17:23:03 [warn] [event-loop-stall] main process blocked for 846803ms [likely sleep: duration_heuristic] (task none, total 9, cumulative 26220ms, rss 253MB)
+2026-08-07 17:23:03 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:23:03 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:23:03 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 17:23:03 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 17:23:03 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 17:23:03 [info] [updater] Checking for updates
+2026-08-07 17:23:03 [info] [process-memory] trigger=interval tree_rss_sum=669MB electron(7)=666MB children(2)=3MB top=[electron_main:78575:253MB electron_renderer:78652:202MB electron_renderer:78590:64MB electron_gpu:78579:49MB electron_utility:78581:46MB] sys_free=4663MB/36864MB sys_free_raw=72MB
+2026-08-07 17:23:04 [info] [growthbook] loaded 248 features (0 changed)
+2026-08-07 17:23:04 [info] [growthbook] next refresh in 60 min
+2026-08-07 17:23:04 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/be178002-0d99-4029-b73b-e0e2e8bc5b03/dxt/blocklist with 0 entries
+2026-08-07 17:23:04 [info] Saved 1 blocklists with 0 entries
+2026-08-07 17:23:04 [info] Successfully updated blocklist
+2026-08-07 17:23:04 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 17:23:04 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 17:23:04 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 17:23:04 [info] Organization allowlist enabled: false
+2026-08-07 17:23:04 [info] Updated allowlist enabled state for org be178002-0d99-4029-b73b-e0e2e8bc5b03: false
+2026-08-07 17:23:04 [info] Checking 0 extensions via can_install API using stored metadata
+2026-08-07 17:23:04 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2026-08-07 17:23:04 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:23:04 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:23:04 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:23:04 [info] [remote-tools-device] authenticated
+2026-08-07 17:23:06 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 17:23:06 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 17:23:08 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 17:23:09 [info] [process-memory] trigger=pressure tree_rss_sum=640MB electron(7)=637MB children(2)=3MB top=[electron_main:78575:246MB electron_renderer:78652:183MB electron_renderer:78590:65MB electron_gpu:78579:47MB electron_utility:78581:44MB] sys_free=4059MB/36864MB sys_free_raw=22MB
+2026-08-07 17:23:57 [warn] [event-loop-stall] main process blocked for 40446ms [likely sleep: duration_heuristic] (task none, total 9, cumulative 26220ms, rss 209MB)
+2026-08-07 17:23:57 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:23:57 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:23:58 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:23:58 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:23:58 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:23:59 [info] [remote-tools-device] authenticated
+2026-08-07 17:23:59 [info] [process-memory] trigger=interval tree_rss_sum=576MB electron(7)=573MB children(2)=3MB top=[electron_main:78575:206MB electron_renderer:78652:161MB electron_renderer:78590:64MB electron_gpu:78579:47MB electron_utility:78581:43MB] sys_free=4385MB/36864MB sys_free_raw=84MB
+2026-08-07 17:24:03 [info] [EventLogging] Flushing 14 events
+2026-08-07 17:25:15 [warn] [event-loop-stall] main process blocked for 62458ms [likely sleep: duration_heuristic] (task none, total 9, cumulative 26220ms, rss 213MB)
+2026-08-07 17:25:15 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:25:15 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:25:15 [info] [process-memory] trigger=interval tree_rss_sum=595MB electron(7)=591MB children(2)=3MB top=[electron_main:78575:213MB electron_renderer:78652:169MB electron_renderer:78590:64MB electron_gpu:78579:47MB electron_utility:78581:45MB] sys_free=5059MB/36864MB sys_free_raw=65MB
+2026-08-07 17:25:16 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:25:16 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:25:16 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:25:16 [info] [remote-tools-device] authenticated
+2026-08-07 17:38:49 [warn] [event-loop-stall] main process blocked for 776029ms [likely sleep: duration_heuristic] (task none, total 9, cumulative 26220ms, rss 196MB)
+2026-08-07 17:38:49 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:38:49 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:38:49 [info] [EventLogging] Flushing 8 events
+2026-08-07 17:38:49 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 17:38:50 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:38:50 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:38:50 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:38:51 [info] [remote-tools-device] authenticated
+2026-08-07 17:38:52 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 17:38:58 [info] [process-memory] trigger=interval tree_rss_sum=585MB electron(7)=582MB children(2)=3MB top=[electron_main:78575:198MB electron_renderer:78652:172MB electron_renderer:78590:66MB electron_gpu:78579:50MB electron_utility:78581:44MB] sys_free=4949MB/36864MB sys_free_raw=58MB
+2026-08-07 17:43:38 [warn] [event-loop-stall] main process blocked for 278028ms [likely sleep: duration_heuristic] (task none, total 9, cumulative 26220ms, rss 144MB)
+2026-08-07 17:43:38 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:43:38 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:43:39 [info] [EventLogging] Flushing 6 events
+2026-08-07 17:43:39 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 4286969ms)
+2026-08-07 17:43:39 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 17:43:39 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 17:43:39 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:43:39 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 17:43:40 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:43:40 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:43:40 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 17:43:40 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 17:43:40 [info] [remote-tools-device] authenticated
+2026-08-07 17:43:47 [info] [process-memory] trigger=interval tree_rss_sum=477MB electron(7)=473MB children(2)=3MB top=[electron_main:78575:151MB electron_renderer:78652:121MB electron_renderer:78590:63MB electron_gpu:78579:47MB electron_utility:78581:43MB] sys_free=4799MB/36864MB sys_free_raw=36MB
+2026-08-07 17:43:55 [warn] [event-loop-stall] main process blocked for 1825ms (task none, total 10, cumulative 28045ms, rss 117MB)
+2026-08-07 17:43:56 [info] [process-memory] trigger=stall tree_rss_sum=382MB electron(7)=379MB children(2)=3MB top=[electron_main:78575:112MB electron_renderer:78652:83MB electron_renderer:78590:58MB electron_gpu:78579:43MB electron_utility:78581:37MB] sys_free=3823MB/36864MB sys_free_raw=58MB
+2026-08-07 17:44:49 [warn] [event-loop-stall] main process blocked for 34028ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 157MB)
+2026-08-07 17:44:49 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:44:49 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:44:49 [info] [EventLogging] Flushing 7 events
+2026-08-07 17:44:49 [info] [process-memory] trigger=interval tree_rss_sum=528MB electron(7)=525MB children(2)=3MB top=[electron_renderer:78652:173MB electron_main:78575:159MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4728MB/36864MB sys_free_raw=60MB
+2026-08-07 17:44:50 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:44:50 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:44:50 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:44:50 [info] [remote-tools-device] authenticated
+2026-08-07 17:46:38 [warn] [event-loop-stall] main process blocked for 93436ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 177MB)
+2026-08-07 17:46:38 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:46:38 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:46:38 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 17:46:38 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 17:46:38 [info] [EventLogging] Flushing 5 events
+2026-08-07 17:46:39 [info] [process-memory] trigger=interval tree_rss_sum=554MB electron(7)=551MB children(2)=3MB top=[electron_renderer:78652:179MB electron_main:78575:177MB electron_renderer:78590:59MB electron_gpu:78579:46MB electron_utility:78581:41MB] sys_free=3777MB/36864MB sys_free_raw=55MB
+2026-08-07 17:46:39 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:46:40 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:46:40 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:46:40 [info] [remote-tools-device] authenticated
+2026-08-07 17:46:44 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 17:46:44 [info] [process-memory] trigger=pressure tree_rss_sum=540MB electron(7)=537MB children(2)=3MB top=[electron_main:78575:178MB electron_renderer:78652:167MB electron_renderer:78590:58MB electron_gpu:78579:46MB electron_utility:78581:40MB] sys_free=4510MB/36864MB sys_free_raw=83MB
+2026-08-07 17:47:12 [warn] [event-loop-stall] main process blocked for 23757ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 178MB)
+2026-08-07 17:47:12 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:47:12 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:47:13 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:47:13 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:47:13 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:47:13 [info] [remote-tools-device] authenticated
+2026-08-07 17:47:29 [warn] [event-loop-stall] main process blocked for 6396ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 178MB)
+2026-08-07 17:47:35 [info] [process-memory] trigger=interval tree_rss_sum=542MB electron(7)=539MB children(2)=3MB top=[electron_main:78575:176MB electron_renderer:78652:172MB electron_renderer:78590:58MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=3639MB/36864MB sys_free_raw=65MB
+2026-08-07 17:47:39 [info] [EventLogging] Flushing 9 events
+2026-08-07 17:48:16 [warn] [event-loop-stall] main process blocked for 16306ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 150MB)
+2026-08-07 17:48:16 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 17:48:16 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 17:48:32 [info] [process-memory] trigger=interval tree_rss_sum=528MB electron(7)=525MB children(2)=3MB top=[electron_renderer:78652:173MB electron_main:78575:159MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:41MB] sys_free=5124MB/36864MB sys_free_raw=351MB
+2026-08-07 17:48:45 [warn] [event-loop-stall] main process blocked for 12618ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 163MB)
+2026-08-07 17:48:48 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 17:48:48 [info] [process-memory] trigger=pressure tree_rss_sum=542MB electron(7)=538MB children(2)=3MB top=[electron_main:78575:172MB electron_renderer:78652:172MB electron_renderer:78590:60MB electron_gpu:78579:46MB electron_utility:78581:41MB] sys_free=4718MB/36864MB sys_free_raw=62MB
+2026-08-07 17:49:05 [warn] [event-loop-stall] main process blocked for 7226ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 170MB)
+2026-08-07 17:49:16 [info] [EventLogging] Flushing 4 events
+2026-08-07 17:49:51 [warn] [event-loop-stall] main process blocked for 23810ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 219MB)
+2026-08-07 17:49:51 [info] [process-memory] trigger=interval tree_rss_sum=589MB electron(7)=586MB children(2)=3MB top=[electron_main:78575:219MB electron_renderer:78652:174MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4625MB/36864MB sys_free_raw=74MB
+2026-08-07 17:51:37 [warn] [event-loop-stall] main process blocked for 96509ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 219MB)
+2026-08-07 17:51:37 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:51:37 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:51:37 [info] [EventLogging] Flushing 4 events
+2026-08-07 17:51:37 [info] [process-memory] trigger=interval tree_rss_sum=586MB electron(7)=583MB children(2)=3MB top=[electron_main:78575:219MB electron_renderer:78652:171MB electron_renderer:78590:60MB electron_gpu:78579:44MB electron_utility:78581:42MB] sys_free=4756MB/36864MB sys_free_raw=78MB
+2026-08-07 17:51:38 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:51:38 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:51:38 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:51:38 [info] [remote-tools-device] authenticated
+2026-08-07 17:53:29 [warn] [event-loop-stall] main process blocked for 102222ms [likely sleep: duration_heuristic] (task webrequest:before-send-headers=0ms, total 10, cumulative 28045ms, rss 218MB)
+2026-08-07 17:53:29 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 17:53:29 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 17:53:29 [info] [EventLogging] Flushing 5 events
+2026-08-07 17:53:29 [info] [process-memory] trigger=interval tree_rss_sum=589MB electron(7)=587MB children(2)=3MB top=[electron_main:78575:218MB electron_renderer:78652:174MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4668MB/36864MB sys_free_raw=73MB
+2026-08-07 17:53:30 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 17:53:30 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 17:53:30 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 17:53:30 [info] [remote-tools-device] authenticated
+2026-08-07 18:02:25 [warn] [event-loop-stall] main process blocked for 526291ms [likely sleep: duration_heuristic] (task none, total 10, cumulative 28045ms, rss 220MB)
+2026-08-07 18:02:25 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:02:25 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:02:25 [info] [EventLogging] Flushing 5 events
+2026-08-07 18:02:25 [info] [process-memory] trigger=interval tree_rss_sum=573MB electron(7)=570MB children(2)=3MB top=[electron_main:78575:220MB electron_renderer:78652:153MB electron_renderer:78590:60MB electron_gpu:78579:46MB electron_utility:78581:42MB] sys_free=4654MB/36864MB sys_free_raw=63MB
+2026-08-07 18:02:26 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:02:26 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:02:26 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:02:26 [info] [remote-tools-device] authenticated
+2026-08-07 18:02:29 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:02:29 [info] [process-memory] trigger=pressure tree_rss_sum=508MB electron(7)=505MB children(2)=3MB top=[electron_main:78575:172MB electron_renderer:78652:140MB electron_renderer:78590:58MB electron_gpu:78579:46MB electron_utility:78581:41MB] sys_free=4669MB/36864MB sys_free_raw=61MB
+2026-08-07 18:03:25 [info] [process-memory] trigger=interval tree_rss_sum=553MB electron(7)=550MB children(2)=3MB top=[electron_main:78575:180MB electron_renderer:78652:175MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4818MB/36864MB sys_free_raw=225MB
+2026-08-07 18:03:26 [info] [EventLogging] Flushing 3 events
+2026-08-07 18:03:34 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:03:34 [info] [process-memory] trigger=pressure tree_rss_sum=561MB electron(7)=558MB children(2)=3MB top=[electron_renderer:78652:182MB electron_main:78575:181MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=3947MB/36864MB sys_free_raw=104MB
+2026-08-07 18:03:39 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 18:03:39 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 18:03:39 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 18:03:39 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 18:04:21 [info] [process-memory] trigger=interval tree_rss_sum=560MB electron(7)=557MB children(2)=3MB top=[electron_renderer:78652:182MB electron_main:78575:181MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4810MB/36864MB sys_free_raw=75MB
+2026-08-07 18:04:34 [info] [EventLogging] Flushing 1 events
+2026-08-07 18:04:39 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:04:39 [info] [process-memory] trigger=pressure tree_rss_sum=562MB electron(7)=559MB children(2)=3MB top=[electron_renderer:78652:183MB electron_main:78575:182MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4586MB/36864MB sys_free_raw=69MB
+2026-08-07 18:05:24 [info] [process-memory] trigger=interval tree_rss_sum=553MB electron(7)=550MB children(2)=3MB top=[electron_main:78575:181MB electron_renderer:78652:176MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4790MB/36864MB sys_free_raw=105MB
+2026-08-07 18:05:28 [warn] [event-loop-stall] main process blocked for 652ms (task none, total 11, cumulative 28697ms, rss 183MB)
+2026-08-07 18:05:28 [info] [process-memory] trigger=stall tree_rss_sum=560MB electron(7)=557MB children(2)=3MB top=[electron_main:78575:183MB electron_renderer:78652:179MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4629MB/36864MB sys_free_raw=117MB
+2026-08-07 18:05:39 [info] [EventLogging] Flushing 2 events
+2026-08-07 18:05:42 [warn] [event-loop-stall] main process blocked for 1679ms (task none, total 12, cumulative 30376ms, rss 182MB)
+2026-08-07 18:05:42 [info] [process-memory] trigger=stall tree_rss_sum=561MB electron(7)=558MB children(2)=3MB top=[electron_main:78575:182MB electron_renderer:78652:180MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=5071MB/36864MB sys_free_raw=368MB
+2026-08-07 18:05:46 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:05:59 [warn] [event-loop-stall] main process blocked for 8086ms [likely sleep: duration_heuristic] (task none, total 12, cumulative 30376ms, rss 183MB)
+2026-08-07 18:06:19 [warn] [event-loop-stall] main process blocked for 10054ms [likely sleep: duration_heuristic] (task none, total 12, cumulative 30376ms, rss 187MB)
+2026-08-07 18:06:21 [info] [process-memory] trigger=interval tree_rss_sum=567MB electron(7)=564MB children(2)=3MB top=[electron_main:78575:187MB electron_renderer:78652:181MB electron_renderer:78590:60MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4854MB/36864MB sys_free_raw=119MB
+2026-08-07 18:06:40 [warn] [event-loop-stall] main process blocked for 11812ms [likely sleep: duration_heuristic] (task none, total 12, cumulative 30376ms, rss 187MB)
+2026-08-07 18:06:42 [info] [EventLogging] Flushing 5 events
+2026-08-07 18:08:05 [warn] [event-loop-stall] main process blocked for 73522ms [likely sleep: duration_heuristic] (task none, total 12, cumulative 30376ms, rss 177MB)
+2026-08-07 18:08:06 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:08:06 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:08:06 [info] [process-memory] trigger=interval tree_rss_sum=545MB electron(7)=542MB children(2)=3MB top=[electron_main:78575:177MB electron_renderer:78652:170MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4888MB/36864MB sys_free_raw=266MB
+2026-08-07 18:08:07 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:08:07 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:08:07 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:08:07 [info] [remote-tools-device] authenticated
+2026-08-07 18:08:20 [warn] [event-loop-stall] main process blocked for 908ms (task none, total 13, cumulative 31284ms, rss 180MB)
+2026-08-07 18:08:20 [info] [process-memory] trigger=stall tree_rss_sum=530MB electron(7)=527MB children(2)=3MB top=[electron_main:78575:180MB electron_renderer:78652:153MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=5453MB/36864MB sys_free_raw=553MB
+2026-08-07 18:10:26 [warn] [event-loop-stall] main process blocked for 117786ms [likely sleep: duration_heuristic] (task none, total 13, cumulative 31284ms, rss 183MB)
+2026-08-07 18:10:26 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:10:26 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:10:26 [info] [EventLogging] Flushing 9 events
+2026-08-07 18:10:26 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 18:10:27 [info] [process-memory] trigger=interval tree_rss_sum=534MB electron(7)=531MB children(2)=3MB top=[electron_main:78575:183MB electron_renderer:78652:153MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4984MB/36864MB sys_free_raw=69MB
+2026-08-07 18:10:27 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:10:27 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:10:27 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:10:27 [info] [remote-tools-device] authenticated
+2026-08-07 18:10:33 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:10:33 [info] [process-memory] trigger=pressure tree_rss_sum=539MB electron(7)=535MB children(2)=3MB top=[electron_main:78575:188MB electron_renderer:78652:153MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4719MB/36864MB sys_free_raw=95MB
+2026-08-07 18:12:56 [warn] [event-loop-stall] main process blocked for 139988ms [likely sleep: duration_heuristic] (task none, total 13, cumulative 31284ms, rss 190MB)
+2026-08-07 18:12:56 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:12:56 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:12:56 [info] [EventLogging] Flushing 6 events
+2026-08-07 18:12:56 [info] [process-memory] trigger=interval tree_rss_sum=541MB electron(7)=538MB children(2)=3MB top=[electron_main:78575:190MB electron_renderer:78652:153MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=5061MB/36864MB sys_free_raw=434MB
+2026-08-07 18:12:57 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:12:57 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:12:57 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:12:57 [info] [remote-tools-device] authenticated
+2026-08-07 18:13:18 [warn] [event-loop-stall] main process blocked for 9293ms [likely sleep: duration_heuristic] (task none, total 13, cumulative 31284ms, rss 188MB)
+2026-08-07 18:13:38 [warn] [event-loop-stall] main process blocked for 10938ms [likely sleep: duration_heuristic] (task none, total 13, cumulative 31284ms, rss 186MB)
+2026-08-07 18:14:01 [warn] [event-loop-stall] main process blocked for 12756ms [likely sleep: duration_heuristic] (task none, total 13, cumulative 31284ms, rss 185MB)
+2026-08-07 18:14:01 [info] [EventLogging] Flushing 5 events
+2026-08-07 18:14:01 [info] [process-memory] trigger=interval tree_rss_sum=557MB electron(7)=555MB children(2)=3MB top=[electron_main:78575:185MB electron_renderer:78652:175MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4570MB/36864MB sys_free_raw=67MB
+2026-08-07 18:14:30 [warn] [event-loop-stall] main process blocked for 819ms (task none, total 14, cumulative 32103ms, rss 225MB)
+2026-08-07 18:14:31 [info] [process-memory] trigger=stall tree_rss_sum=706MB electron(7)=702MB children(2)=3MB top=[electron_renderer:78652:282MB electron_main:78575:225MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=5171MB/36864MB sys_free_raw=317MB
+2026-08-07 18:14:32 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:14:47 [warn] [event-loop-stall] main process blocked for 9053ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 224MB)
+2026-08-07 18:15:03 [warn] [event-loop-stall] main process blocked for 6193ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 223MB)
+2026-08-07 18:15:03 [info] [process-memory] trigger=interval tree_rss_sum=704MB electron(7)=701MB children(2)=3MB top=[electron_renderer:78652:282MB electron_main:78575:223MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4887MB/36864MB sys_free_raw=70MB
+2026-08-07 18:15:57 [warn] [event-loop-stall] main process blocked for 44567ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 213MB)
+2026-08-07 18:15:57 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:15:57 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:15:57 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:15:58 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:15:58 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:15:58 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:15:58 [info] [remote-tools-device] authenticated
+2026-08-07 18:16:04 [info] [process-memory] trigger=interval tree_rss_sum=680MB electron(7)=677MB children(2)=3MB top=[electron_renderer:78652:270MB electron_main:78575:213MB electron_renderer:78590:58MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4704MB/36864MB sys_free_raw=73MB
+2026-08-07 18:16:16 [warn] [event-loop-stall] main process blocked for 8060ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 211MB)
+2026-08-07 18:21:31 [warn] [event-loop-stall] main process blocked for 305313ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 176MB)
+2026-08-07 18:21:31 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:21:31 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:21:31 [info] [EventLogging] Flushing 6 events
+2026-08-07 18:21:31 [info] [process-memory] trigger=interval tree_rss_sum=542MB electron(7)=538MB children(2)=3MB top=[electron_main:78575:176MB electron_renderer:78652:171MB electron_renderer:78590:58MB electron_gpu:78579:44MB electron_utility:78581:42MB] sys_free=4828MB/36864MB sys_free_raw=69MB
+2026-08-07 18:21:32 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:21:32 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:21:32 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:21:32 [info] [remote-tools-device] authenticated
+2026-08-07 18:21:58 [warn] [event-loop-stall] main process blocked for 17355ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 171MB)
+2026-08-07 18:21:58 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:21:58 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:21:59 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:21:59 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:21:59 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:22:00 [info] [remote-tools-device] authenticated
+2026-08-07 18:22:07 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:22:07 [info] [process-memory] trigger=pressure tree_rss_sum=529MB electron(7)=525MB children(2)=3MB top=[electron_main:78575:173MB electron_renderer:78652:160MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=3655MB/36864MB sys_free_raw=65MB
+2026-08-07 18:22:50 [warn] [event-loop-stall] main process blocked for 20026ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 180MB)
+2026-08-07 18:22:50 [info] [EventLogging] Flushing 9 events
+2026-08-07 18:22:51 [info] [process-memory] trigger=interval tree_rss_sum=558MB electron(7)=555MB children(2)=3MB top=[electron_renderer:78652:182MB electron_main:78575:180MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4856MB/36864MB sys_free_raw=71MB
+2026-08-07 18:23:11 [warn] [event-loop-stall] main process blocked for 8071ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 160MB)
+2026-08-07 18:23:11 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 18:23:11 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 18:23:11 [info] [updater] Checking for updates
+2026-08-07 18:23:12 [info] [growthbook] loaded 249 features (1 changed)
+2026-08-07 18:23:12 [info] [growthbook] next refresh in 60 min
+2026-08-07 18:23:14 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 18:23:14 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 18:23:29 [warn] [event-loop-stall] main process blocked for 5328ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 182MB)
+2026-08-07 18:23:39 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 18:23:39 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 18:23:39 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 18:23:39 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 18:24:31 [warn] [event-loop-stall] main process blocked for 51362ms [likely sleep: duration_heuristic] (task none, total 14, cumulative 32103ms, rss 182MB)
+2026-08-07 18:24:31 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:24:31 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:24:31 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:24:31 [info] [process-memory] trigger=interval tree_rss_sum=593MB electron(7)=590MB children(2)=3MB top=[electron_renderer:78652:214MB electron_main:78575:182MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4878MB/36864MB sys_free_raw=56MB
+2026-08-07 18:24:32 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:24:32 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:24:32 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:24:32 [info] [remote-tools-device] authenticated
+2026-08-07 18:24:37 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:24:37 [info] [process-memory] trigger=pressure tree_rss_sum=597MB electron(7)=594MB children(2)=3MB top=[electron_renderer:78652:214MB electron_main:78575:186MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4693MB/36864MB sys_free_raw=80MB
+2026-08-07 18:24:43 [warn] [event-loop-stall] main process blocked for 2604ms (task none, total 15, cumulative 34707ms, rss 186MB)
+2026-08-07 18:25:49 [warn] [event-loop-stall] main process blocked for 57863ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 186MB)
+2026-08-07 18:25:49 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:25:49 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:25:49 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:25:49 [info] [process-memory] trigger=interval tree_rss_sum=594MB electron(7)=591MB children(2)=3MB top=[electron_renderer:78652:210MB electron_main:78575:186MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4758MB/36864MB sys_free_raw=68MB
+2026-08-07 18:25:50 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:25:50 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:25:50 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:25:50 [info] [remote-tools-device] authenticated
+2026-08-07 18:26:46 [warn] [event-loop-stall] main process blocked for 46864ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 188MB)
+2026-08-07 18:26:46 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:26:46 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:26:47 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:26:48 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:26:48 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:26:48 [info] [remote-tools-device] authenticated
+2026-08-07 18:26:50 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:26:51 [info] [process-memory] trigger=interval tree_rss_sum=579MB electron(7)=576MB children(2)=3MB top=[electron_renderer:78652:200MB electron_main:78575:182MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4700MB/36864MB sys_free_raw=66MB
+2026-08-07 18:27:23 [warn] [event-loop-stall] main process blocked for 21910ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 185MB)
+2026-08-07 18:28:13 [warn] [event-loop-stall] main process blocked for 35726ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 186MB)
+2026-08-07 18:28:13 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:28:13 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:28:13 [info] [process-memory] trigger=interval tree_rss_sum=580MB electron(7)=577MB children(2)=3MB top=[electron_renderer:78652:197MB electron_main:78575:186MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=5368MB/36864MB sys_free_raw=535MB
+2026-08-07 18:28:14 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:28:14 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:28:14 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:28:14 [info] [remote-tools-device] authenticated
+2026-08-07 18:28:58 [warn] [event-loop-stall] main process blocked for 35702ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 190MB)
+2026-08-07 18:28:58 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:28:58 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:28:58 [info] [EventLogging] Flushing 9 events
+2026-08-07 18:28:59 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:28:59 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:28:59 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:28:59 [info] [remote-tools-device] authenticated
+2026-08-07 18:29:02 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:29:03 [info] [process-memory] trigger=pressure tree_rss_sum=595MB electron(7)=592MB children(2)=3MB top=[electron_renderer:78652:205MB electron_main:78575:192MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4958MB/36864MB sys_free_raw=65MB
+2026-08-07 18:29:15 [warn] [event-loop-stall] main process blocked for 6503ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 190MB)
+2026-08-07 18:29:17 [info] [process-memory] trigger=interval tree_rss_sum=587MB electron(7)=584MB children(2)=3MB top=[electron_renderer:78652:199MB electron_main:78575:191MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=3909MB/36864MB sys_free_raw=59MB
+2026-08-07 18:30:00 [warn] [event-loop-stall] main process blocked for 27011ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 178MB)
+2026-08-07 18:30:00 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:30:00 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:30:00 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:30:01 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:30:01 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:30:01 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:30:01 [info] [remote-tools-device] authenticated
+2026-08-07 18:30:28 [warn] [event-loop-stall] main process blocked for 18261ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 181MB)
+2026-08-07 18:30:28 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:30:28 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:30:28 [info] [process-memory] trigger=interval tree_rss_sum=557MB electron(7)=554MB children(2)=3MB top=[electron_main:78575:181MB electron_renderer:78652:179MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4970MB/36864MB sys_free_raw=128MB
+2026-08-07 18:30:29 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:30:29 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:30:29 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:30:29 [info] [remote-tools-device] authenticated
+2026-08-07 18:30:48 [warn] [event-loop-stall] main process blocked for 10076ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 182MB)
+2026-08-07 18:37:29 [warn] [event-loop-stall] main process blocked for 391332ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 182MB)
+2026-08-07 18:37:29 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:37:29 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:37:29 [info] [EventLogging] Flushing 11 events
+2026-08-07 18:37:29 [info] [process-memory] trigger=interval tree_rss_sum=557MB electron(7)=554MB children(2)=3MB top=[electron_main:78575:182MB electron_renderer:78652:178MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4664MB/36864MB sys_free_raw=68MB
+2026-08-07 18:37:30 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:37:30 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:37:30 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:37:30 [info] [remote-tools-device] authenticated
+2026-08-07 18:39:59 [warn] [event-loop-stall] main process blocked for 139936ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 199MB)
+2026-08-07 18:39:59 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:39:59 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:39:59 [info] [EventLogging] Flushing 5 events
+2026-08-07 18:39:59 [info] [process-memory] trigger=interval tree_rss_sum=530MB electron(7)=527MB children(2)=3MB top=[electron_main:78575:201MB electron_renderer:78652:134MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=3925MB/36864MB sys_free_raw=76MB
+2026-08-07 18:40:00 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:40:00 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:40:00 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:40:00 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:40:00 [info] [process-memory] trigger=pressure tree_rss_sum=542MB electron(7)=539MB children(2)=3MB top=[electron_main:78575:212MB electron_renderer:78652:134MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4213MB/36864MB sys_free_raw=254MB
+2026-08-07 18:40:00 [info] [remote-tools-device] authenticated
+2026-08-07 18:40:29 [warn] [event-loop-stall] main process blocked for 12744ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 208MB)
+2026-08-07 18:40:29 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 18:44:56 [warn] [event-loop-stall] main process blocked for 244887ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 182MB)
+2026-08-07 18:44:56 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:44:56 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:44:56 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:44:56 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 3677655ms)
+2026-08-07 18:44:56 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 18:44:56 [info] [process-memory] trigger=interval tree_rss_sum=654MB electron(7)=651MB children(2)=3MB top=[electron_renderer:78652:277MB electron_main:78575:182MB electron_renderer:78590:59MB electron_gpu:78579:44MB electron_utility:78581:42MB] sys_free=5334MB/36864MB sys_free_raw=380MB
+2026-08-07 18:44:57 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:44:57 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 18:44:57 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 18:44:57 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:44:57 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:44:57 [info] [remote-tools-device] authenticated
+2026-08-07 18:44:57 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 18:44:57 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 18:45:19 [warn] [event-loop-stall] main process blocked for 12633ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 188MB)
+2026-08-07 18:51:46 [warn] [event-loop-stall] main process blocked for 377803ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 188MB)
+2026-08-07 18:51:46 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:51:46 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:51:46 [info] [EventLogging] Flushing 7 events
+2026-08-07 18:51:46 [info] [process-memory] trigger=interval tree_rss_sum=659MB electron(7)=655MB children(2)=3MB top=[electron_renderer:78652:273MB electron_main:78575:188MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:43MB] sys_free=4629MB/36864MB sys_free_raw=61MB
+2026-08-07 18:51:47 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:51:47 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:51:47 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:51:47 [info] [remote-tools-device] authenticated
+2026-08-07 18:51:53 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 18:51:53 [info] [process-memory] trigger=pressure tree_rss_sum=650MB electron(7)=646MB children(2)=3MB top=[electron_renderer:78652:272MB electron_main:78575:181MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4666MB/36864MB sys_free_raw=67MB
+2026-08-07 18:52:50 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:52:50 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:52:50 [warn] [event-loop-stall] main process blocked for 54204ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 182MB)
+2026-08-07 18:52:50 [info] [EventLogging] Flushing 6 events
+2026-08-07 18:52:50 [info] [process-memory] trigger=interval tree_rss_sum=651MB electron(7)=648MB children(2)=3MB top=[electron_renderer:78652:272MB electron_main:78575:182MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4653MB/36864MB sys_free_raw=66MB
+2026-08-07 18:52:51 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:52:52 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:52:52 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:52:52 [info] [remote-tools-device] authenticated
+2026-08-07 18:59:09 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:59:09 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:59:09 [warn] [event-loop-stall] main process blocked for 368900ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 186MB)
+2026-08-07 18:59:09 [info] [EventLogging] Flushing 5 events
+2026-08-07 18:59:09 [info] [process-memory] trigger=interval tree_rss_sum=655MB electron(7)=652MB children(2)=3MB top=[electron_renderer:78652:272MB electron_main:78575:186MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4803MB/36864MB sys_free_raw=216MB
+2026-08-07 18:59:10 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:59:10 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:59:10 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:59:11 [info] [remote-tools-device] authenticated
+2026-08-07 18:59:42 [warn] [event-loop-stall] main process blocked for 22846ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 172MB)
+2026-08-07 18:59:42 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 18:59:42 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 18:59:43 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 18:59:43 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 18:59:43 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 18:59:43 [info] [remote-tools-device] authenticated
+2026-08-07 19:09:36 [warn] [event-loop-stall] main process blocked for 580347ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 175MB)
+2026-08-07 19:09:36 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:09:36 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:09:36 [info] [EventLogging] Flushing 10 events
+2026-08-07 19:09:36 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 19:09:36 [info] [process-memory] trigger=interval tree_rss_sum=555MB electron(7)=552MB children(2)=3MB top=[electron_renderer:78652:183MB electron_main:78575:175MB electron_renderer:78590:59MB electron_gpu:78579:45MB electron_utility:78581:42MB] sys_free=4997MB/36864MB sys_free_raw=227MB
+2026-08-07 19:09:37 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 19:09:37 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 19:09:37 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 19:09:37 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:09:37 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:09:37 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:09:38 [info] [remote-tools-device] authenticated
+2026-08-07 19:10:05 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 19:10:05 [info] [process-memory] trigger=pressure tree_rss_sum=508MB electron(7)=505MB children(2)=3MB top=[electron_renderer:78652:168MB electron_main:78575:154MB electron_renderer:78590:56MB electron_gpu:78579:42MB electron_utility:78581:40MB] sys_free=4716MB/36864MB sys_free_raw=65MB
+2026-08-07 19:10:32 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 19:10:37 [info] [EventLogging] Flushing 3 events
+2026-08-07 19:10:41 [info] [process-memory] trigger=interval tree_rss_sum=520MB electron(7)=518MB children(2)=3MB top=[electron_renderer:78652:173MB electron_main:78575:161MB electron_renderer:78590:55MB electron_gpu:78579:42MB electron_utility:78581:42MB] sys_free=4548MB/36864MB sys_free_raw=116MB
+2026-08-07 19:11:10 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 19:11:19 [info] [process-memory] trigger=pressure tree_rss_sum=416MB electron(7)=414MB children(2)=3MB top=[electron_main:78575:140MB electron_renderer:78652:93MB electron_renderer:78590:55MB electron_utility:78581:41MB electron_gpu:78579:41MB] sys_free=4516MB/36864MB sys_free_raw=94MB
+2026-08-07 19:11:50 [info] [process-memory] trigger=interval tree_rss_sum=435MB(electron-only) electron(7)=435MB children=unavailable(ps-failed) top=[electron_main:78575:139MB electron_renderer:78652:117MB electron_renderer:78590:57MB electron_gpu:78579:41MB electron_utility:78581:38MB] sys_free=4484MB/36864MB sys_free_raw=52MB
+2026-08-07 19:12:10 [info] [EventLogging] Flushing 1 events
+2026-08-07 19:12:15 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 19:12:24 [info] [process-memory] trigger=pressure tree_rss_sum=404MB electron(7)=401MB children(2)=3MB top=[electron_main:78575:135MB electron_renderer:78652:85MB electron_renderer:78590:55MB electron_gpu:78579:41MB electron_utility:78581:40MB] sys_free=4475MB/36864MB sys_free_raw=56MB
+2026-08-07 19:20:21 [warn] [event-loop-stall] main process blocked for 461277ms [likely sleep: duration_heuristic] (task none, total 15, cumulative 34707ms, rss 130MB)
+2026-08-07 19:20:21 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:20:21 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:20:21 [info] [EventLogging] Flushing 4 events
+2026-08-07 19:20:21 [info] [process-memory] trigger=interval tree_rss_sum=394MB electron(7)=391MB children(2)=3MB top=[electron_main:78575:133MB electron_renderer:78652:79MB electron_renderer:78590:55MB electron_gpu:78579:41MB electron_utility:78581:38MB] sys_free=4525MB/36864MB sys_free_raw=60MB
+2026-08-07 19:20:22 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:20:22 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:20:22 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:20:22 [info] [remote-tools-device] authenticated
+2026-08-07 19:20:47 [warn] [event-loop-stall] main process blocked for 4456ms (task none, total 16, cumulative 39163ms, rss 160MB)
+2026-08-07 19:20:47 [info] [process-memory] trigger=stall tree_rss_sum=519MB electron(7)=516MB children(2)=3MB top=[electron_renderer:78652:170MB electron_main:78575:160MB electron_renderer:78590:57MB electron_utility:78581:41MB electron_gpu:78579:41MB] sys_free=3822MB/36864MB sys_free_raw=193MB
+2026-08-07 19:21:05 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 19:21:06 [info] [process-memory] trigger=pressure tree_rss_sum=496MB electron(7)=493MB children(2)=3MB top=[electron_renderer:78652:164MB electron_main:78575:147MB electron_renderer:78590:55MB electron_gpu:78579:42MB electron_utility:78581:41MB] sys_free=3827MB/36864MB sys_free_raw=174MB
+2026-08-07 19:24:11 [warn] [event-loop-stall] main process blocked for 182266ms [likely sleep: duration_heuristic] (task none, total 16, cumulative 39163ms, rss 160MB)
+2026-08-07 19:24:11 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:24:11 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:24:12 [info] [EventLogging] Flushing 7 events
+2026-08-07 19:24:12 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 19:24:12 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 19:24:12 [info] [updater] Checking for updates
+2026-08-07 19:24:12 [info] [process-memory] trigger=interval tree_rss_sum=517MB electron(7)=514MB children(2)=3MB top=[electron_renderer:78652:168MB electron_main:78575:160MB electron_renderer:78590:55MB electron_gpu:78579:42MB electron_utility:78581:41MB] sys_free=3974MB/36864MB sys_free_raw=79MB
+2026-08-07 19:24:12 [info] [growthbook] loaded 249 features (0 changed)
+2026-08-07 19:24:12 [info] [growthbook] next refresh in 60 min
+2026-08-07 19:24:12 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/be178002-0d99-4029-b73b-e0e2e8bc5b03/dxt/blocklist with 0 entries
+2026-08-07 19:24:12 [info] Saved 1 blocklists with 0 entries
+2026-08-07 19:24:12 [info] Successfully updated blocklist
+2026-08-07 19:24:12 [info] Organization allowlist enabled: false
+2026-08-07 19:24:12 [info] Updated allowlist enabled state for org be178002-0d99-4029-b73b-e0e2e8bc5b03: false
+2026-08-07 19:24:12 [info] Checking 0 extensions via can_install API using stored metadata
+2026-08-07 19:24:12 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2026-08-07 19:24:12 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:24:13 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:24:13 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:24:13 [info] [remote-tools-device] authenticated
+2026-08-07 19:24:14 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 19:24:14 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 19:26:42 [warn] [event-loop-stall] main process blocked for 140822ms [likely sleep: duration_heuristic] (task none, total 16, cumulative 39163ms, rss 220MB)
+2026-08-07 19:26:42 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:26:42 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:26:42 [info] [EventLogging] Flushing 7 events
+2026-08-07 19:26:42 [info] [process-memory] trigger=interval tree_rss_sum=688MB electron(7)=685MB children(2)=3MB top=[electron_renderer:78652:279MB electron_main:78575:220MB electron_renderer:78590:57MB electron_utility:78581:41MB electron_gpu:78579:41MB] sys_free=4560MB/36864MB sys_free_raw=70MB
+2026-08-07 19:26:43 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:26:43 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:26:43 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:26:43 [info] [remote-tools-device] authenticated
+2026-08-07 19:27:28 [warn] [event-loop-stall] main process blocked for 31996ms [likely sleep: duration_heuristic] (task none, total 16, cumulative 39163ms, rss 159MB)
+2026-08-07 19:27:28 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:27:28 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:27:29 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:27:29 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:27:29 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:27:29 [info] [remote-tools-device] authenticated
+2026-08-07 19:43:54 [warn] [event-loop-stall] main process blocked for 976928ms [likely sleep: duration_heuristic] (task webrequest:before-send-headers=2ms, total 16, cumulative 39163ms, rss 172MB)
+2026-08-07 19:43:54 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:43:54 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:43:54 [info] [EventLogging] Flushing 10 events
+2026-08-07 19:43:55 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 19:43:55 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 19:43:55 [info] [process-memory] trigger=interval tree_rss_sum=527MB electron(7)=524MB children(2)=3MB top=[electron_main:78575:172MB electron_renderer:78652:168MB electron_renderer:78590:55MB electron_utility:78581:42MB electron_gpu:78579:41MB] sys_free=4488MB/36864MB sys_free_raw=72MB
+2026-08-07 19:43:55 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 19:43:55 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 19:43:55 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 19:43:55 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:43:56 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:43:56 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:43:56 [info] [remote-tools-device] authenticated
+2026-08-07 19:57:37 [warn] [event-loop-stall] main process blocked for 817701ms [likely sleep: duration_heuristic] (task none, total 16, cumulative 39163ms, rss 172MB)
+2026-08-07 19:57:37 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 19:57:37 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 19:57:38 [info] [EventLogging] Flushing 5 events
+2026-08-07 19:57:38 [info] [process-memory] trigger=interval tree_rss_sum=531MB electron(7)=528MB children(2)=3MB top=[electron_main:78575:172MB electron_renderer:78652:170MB electron_renderer:78590:55MB electron_utility:78581:42MB electron_gpu:78579:42MB] sys_free=4617MB/36864MB sys_free_raw=73MB
+2026-08-07 19:57:38 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 19:57:39 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 19:57:39 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 19:57:39 [info] [remote-tools-device] authenticated
+2026-08-07 20:05:09 [warn] [event-loop-stall] main process blocked for 441411ms [likely sleep: duration_heuristic] (task none, total 16, cumulative 39163ms, rss 159MB)
+2026-08-07 20:05:09 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:05:09 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:05:09 [info] [EventLogging] Flushing 5 events
+2026-08-07 20:05:09 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 4812651ms)
+2026-08-07 20:05:09 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 20:05:09 [info] [process-memory] trigger=interval tree_rss_sum=473MB electron(7)=470MB children(2)=3MB top=[electron_main:78575:160MB electron_renderer:78652:127MB electron_renderer:78590:55MB electron_gpu:78579:42MB electron_utility:78581:39MB] sys_free=4576MB/36864MB sys_free_raw=70MB
+2026-08-07 20:05:10 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 20:05:10 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 20:05:10 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:05:10 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:05:10 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:05:10 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 20:05:10 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 20:05:10 [info] [remote-tools-device] authenticated
+2026-08-07 20:05:21 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 20:05:21 [info] [process-memory] trigger=pressure tree_rss_sum=429MB electron(7)=426MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:81MB electron_renderer:78590:57MB electron_gpu:78579:42MB electron_utility:78581:41MB] sys_free=3849MB/36864MB sys_free_raw=73MB
+2026-08-07 20:05:24 [warn] [event-loop-stall] main process blocked for 851ms (task none, total 17, cumulative 40014ms, rss 154MB)
+2026-08-07 20:08:55 [warn] [event-loop-stall] main process blocked for 194360ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 155MB)
+2026-08-07 20:08:55 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 20:08:55 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 20:08:55 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:08:55 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:08:55 [info] [EventLogging] Flushing 8 events
+2026-08-07 20:08:55 [info] [process-memory] trigger=interval tree_rss_sum=506MB electron(7)=503MB children(2)=3MB top=[electron_renderer:78652:163MB electron_main:78575:155MB electron_renderer:78590:57MB electron_gpu:78579:41MB electron_utility:78581:41MB] sys_free=4617MB/36864MB sys_free_raw=66MB
+2026-08-07 20:08:56 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:08:56 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:08:56 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:08:56 [info] [remote-tools-device] authenticated
+2026-08-07 20:18:28 [warn] [event-loop-stall] main process blocked for 562481ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 165MB)
+2026-08-07 20:18:28 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:18:28 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:18:28 [info] [EventLogging] Flushing 5 events
+2026-08-07 20:18:28 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 20:18:28 [info] [process-memory] trigger=interval tree_rss_sum=514MB electron(7)=511MB children(2)=3MB top=[electron_main:78575:165MB electron_renderer:78652:163MB electron_renderer:78590:55MB electron_utility:78581:41MB electron_gpu:78579:41MB] sys_free=4704MB/36864MB sys_free_raw=70MB
+2026-08-07 20:18:29 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:18:29 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:18:29 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:18:29 [info] [remote-tools-device] authenticated
+2026-08-07 20:21:26 [warn] [event-loop-stall] main process blocked for 169097ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 168MB)
+2026-08-07 20:21:26 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:21:26 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:21:26 [info] [EventLogging] Flushing 5 events
+2026-08-07 20:21:26 [info] [process-memory] trigger=interval tree_rss_sum=526MB electron(7)=522MB children(2)=3MB top=[electron_renderer:78652:169MB electron_main:78575:168MB electron_renderer:78590:55MB electron_utility:78581:42MB electron_gpu:78579:41MB] sys_free=4664MB/36864MB sys_free_raw=57MB
+2026-08-07 20:21:27 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:21:27 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:21:27 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:21:27 [info] [remote-tools-device] authenticated
+2026-08-07 20:25:12 [warn] [event-loop-stall] main process blocked for 214908ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 168MB)
+2026-08-07 20:25:13 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:25:13 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:25:13 [info] [EventLogging] Flushing 5 events
+2026-08-07 20:25:13 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 20:25:13 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 20:25:13 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 20:25:13 [info] [updater] Checking for updates
+2026-08-07 20:25:13 [info] [process-memory] trigger=interval tree_rss_sum=469MB electron(7)=465MB children(2)=3MB top=[electron_main:78575:169MB electron_renderer:78652:122MB electron_renderer:78590:52MB electron_utility:78581:40MB electron_gpu:78579:37MB] sys_free=3885MB/36864MB sys_free_raw=72MB
+2026-08-07 20:25:13 [info] [growthbook] loaded 249 features (0 changed)
+2026-08-07 20:25:13 [info] [growthbook] next refresh in 60 min
+2026-08-07 20:25:13 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 20:25:13 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 20:25:13 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 20:25:14 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:25:14 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:25:14 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:25:14 [info] [remote-tools-device] authenticated
+2026-08-07 20:25:15 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 20:25:15 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 20:40:15 [warn] [event-loop-stall] main process blocked for 888036ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 178MB)
+2026-08-07 20:40:15 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:40:15 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:40:15 [info] [EventLogging] Flushing 7 events
+2026-08-07 20:40:15 [info] [process-memory] trigger=interval tree_rss_sum=629MB electron(7)=626MB children(2)=3MB top=[electron_renderer:78652:274MB electron_main:78575:178MB electron_renderer:78590:52MB electron_utility:78581:40MB electron_gpu:78579:38MB] sys_free=4642MB/36864MB sys_free_raw=69MB
+2026-08-07 20:40:16 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 20:40:16 [info] [process-memory] trigger=pressure tree_rss_sum=629MB electron(7)=626MB children(2)=3MB top=[electron_renderer:78652:274MB electron_main:78575:178MB electron_renderer:78590:52MB electron_utility:78581:40MB electron_gpu:78579:38MB] sys_free=4657MB/36864MB sys_free_raw=75MB
+2026-08-07 20:40:16 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:40:16 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:40:16 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:40:16 [info] [remote-tools-device] authenticated
+2026-08-07 20:40:44 [warn] [event-loop-stall] main process blocked for 14613ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 172MB)
+2026-08-07 20:41:19 [warn] [event-loop-stall] main process blocked for 24613ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 165MB)
+2026-08-07 20:41:19 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:41:19 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:41:19 [info] [EventLogging] Flushing 7 events
+2026-08-07 20:41:19 [info] [process-memory] trigger=interval tree_rss_sum=578MB electron(7)=575MB children(2)=3MB top=[electron_renderer:78652:233MB electron_main:78575:165MB electron_renderer:78590:54MB electron_utility:78581:40MB electron_gpu:78579:39MB] sys_free=4574MB/36864MB sys_free_raw=73MB
+2026-08-07 20:41:20 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:41:20 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:41:20 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:41:20 [info] [remote-tools-device] authenticated
+2026-08-07 20:50:53 [warn] [event-loop-stall] main process blocked for 564065ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 142MB)
+2026-08-07 20:50:53 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 20:50:53 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 20:50:53 [info] [EventLogging] Flushing 5 events
+2026-08-07 20:50:53 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 20:50:53 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 20:50:53 [info] [process-memory] trigger=interval tree_rss_sum=483MB electron(7)=480MB children(2)=3MB top=[electron_renderer:78652:164MB electron_main:78575:144MB electron_renderer:78590:52MB electron_utility:78581:38MB electron_gpu:78579:38MB] sys_free=4607MB/36864MB sys_free_raw=69MB
+2026-08-07 20:50:53 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 20:50:53 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 20:50:53 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 20:50:54 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 20:50:54 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 20:50:54 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 20:50:54 [info] [remote-tools-device] authenticated
+2026-08-07 21:07:10 [warn] [event-loop-stall] main process blocked for 966959ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 162MB)
+2026-08-07 21:07:10 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:07:10 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:07:10 [info] [EventLogging] Flushing 5 events
+2026-08-07 21:07:10 [info] [process-memory] trigger=interval tree_rss_sum=466MB electron(7)=463MB children(2)=3MB top=[electron_main:78575:162MB electron_renderer:78652:127MB electron_renderer:78590:52MB electron_utility:78581:40MB electron_gpu:78579:37MB] sys_free=4708MB/36864MB sys_free_raw=69MB
+2026-08-07 21:07:11 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:07:11 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:07:11 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:07:11 [info] [remote-tools-device] authenticated
+2026-08-07 21:07:31 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 21:07:31 [info] [process-memory] trigger=pressure tree_rss_sum=527MB electron(7)=524MB children(2)=3MB top=[electron_main:78575:200MB electron_renderer:78652:164MB electron_renderer:78590:47MB electron_utility:78581:38MB electron_gpu:78579:34MB] sys_free=3887MB/36864MB sys_free_raw=60MB
+2026-08-07 21:08:08 [info] [process-memory] trigger=interval tree_rss_sum=533MB electron(7)=530MB children(2)=3MB top=[electron_main:78575:201MB electron_renderer:78652:168MB electron_renderer:78590:47MB electron_utility:78581:38MB electron_gpu:78579:34MB] sys_free=3883MB/36864MB sys_free_raw=77MB
+2026-08-07 21:08:11 [info] [EventLogging] Flushing 3 events
+2026-08-07 21:08:36 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 21:08:46 [info] [process-memory] trigger=pressure tree_rss_sum=423MB(electron-only) electron(7)=423MB children=unavailable(ps-failed) top=[electron_main:78575:136MB electron_renderer:78652:130MB electron_renderer:78590:47MB electron_utility:78581:37MB electron_gpu:78579:34MB] sys_free=3723MB/36864MB sys_free_raw=89MB
+2026-08-07 21:09:14 [info] [process-memory] trigger=interval tree_rss_sum=418MB(electron-only) electron(7)=418MB children=unavailable(ps-failed) top=[electron_main:78575:140MB electron_renderer:78652:123MB electron_renderer:78590:46MB electron_utility:78581:37MB electron_gpu:78579:33MB] sys_free=3523MB/36864MB sys_free_raw=61MB
+2026-08-07 21:09:36 [info] [EventLogging] Flushing 1 events
+2026-08-07 21:09:41 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 21:09:50 [info] [process-memory] trigger=pressure tree_rss_sum=414MB electron(7)=410MB children(2)=3MB top=[electron_main:78575:133MB electron_renderer:78652:120MB electron_renderer:78590:47MB electron_utility:78581:37MB electron_gpu:78579:34MB] sys_free=4623MB/36864MB sys_free_raw=122MB
+2026-08-07 21:10:11 [info] [process-memory] trigger=interval tree_rss_sum=398MB electron(7)=394MB children(2)=3MB top=[electron_main:78575:126MB electron_renderer:78652:115MB electron_renderer:78590:46MB electron_utility:78581:35MB electron_gpu:78579:32MB] sys_free=4569MB/36864MB sys_free_raw=64MB
+2026-08-07 21:11:26 [warn] [event-loop-stall] main process blocked for 73628ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 127MB)
+2026-08-07 21:11:26 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:11:26 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:11:26 [info] [EventLogging] Flushing 4 events
+2026-08-07 21:11:26 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 3977643ms)
+2026-08-07 21:11:26 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 21:11:27 [info] [process-memory] trigger=interval tree_rss_sum=352MB electron(7)=350MB children(2)=3MB top=[electron_main:78575:129MB electron_renderer:78652:69MB electron_renderer:78590:46MB electron_utility:78581:34MB electron_gpu:78579:33MB] sys_free=4607MB/36864MB sys_free_raw=51MB
+2026-08-07 21:11:27 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 21:11:27 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 21:11:27 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 21:11:27 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 21:11:27 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:11:28 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:11:28 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:11:28 [info] [remote-tools-device] authenticated
+2026-08-07 21:26:13 [warn] [event-loop-stall] main process blocked for 877367ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 103MB)
+2026-08-07 21:26:13 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:26:13 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:26:14 [info] [EventLogging] Flushing 6 events
+2026-08-07 21:26:14 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 21:26:14 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 21:26:14 [info] [updater] Checking for updates
+2026-08-07 21:26:14 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 21:26:14 [info] [process-memory] trigger=interval tree_rss_sum=403MB electron(7)=400MB children(2)=3MB top=[electron_renderer:78652:138MB electron_main:78575:109MB electron_renderer:78590:46MB electron_utility:78581:35MB electron_gpu:78579:33MB] sys_free=3867MB/36864MB sys_free_raw=54MB
+2026-08-07 21:26:14 [info] [growthbook] loaded 249 features (0 changed)
+2026-08-07 21:26:14 [info] [growthbook] next refresh in 60 min
+2026-08-07 21:26:14 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:26:15 [info] Organization allowlist enabled: false
+2026-08-07 21:26:15 [info] Updated allowlist enabled state for org be178002-0d99-4029-b73b-e0e2e8bc5b03: false
+2026-08-07 21:26:15 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/be178002-0d99-4029-b73b-e0e2e8bc5b03/dxt/blocklist with 0 entries
+2026-08-07 21:26:15 [info] Saved 1 blocklists with 0 entries
+2026-08-07 21:26:15 [info] Successfully updated blocklist
+2026-08-07 21:26:15 [info] Checking 0 extensions via can_install API using stored metadata
+2026-08-07 21:26:15 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2026-08-07 21:26:15 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:26:15 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:26:15 [info] [remote-tools-device] authenticated
+2026-08-07 21:26:16 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 21:26:16 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 21:27:51 [warn] [event-loop-stall] main process blocked for 83608ms [likely sleep: duration_heuristic] (task none, total 17, cumulative 40014ms, rss 128MB)
+2026-08-07 21:27:52 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:27:52 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:27:52 [info] [EventLogging] Flushing 7 events
+2026-08-07 21:27:52 [info] [process-memory] trigger=interval tree_rss_sum=402MB electron(7)=399MB children(2)=3MB top=[electron_main:78575:131MB electron_renderer:78652:108MB electron_renderer:78590:48MB electron_utility:78581:37MB electron_gpu:78579:34MB] sys_free=4616MB/36864MB sys_free_raw=60MB
+2026-08-07 21:27:53 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:27:53 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:27:53 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:27:53 [info] [remote-tools-device] authenticated
+2026-08-07 21:28:00 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 21:28:00 [info] [process-memory] trigger=pressure tree_rss_sum=403MB electron(7)=400MB children(2)=3MB top=[electron_main:78575:127MB electron_renderer:78652:117MB electron_renderer:78590:46MB electron_utility:78581:37MB electron_gpu:78579:33MB] sys_free=4709MB/36864MB sys_free_raw=63MB
+2026-08-07 21:28:02 [warn] [event-loop-stall] main process blocked for 797ms (task none, total 18, cumulative 40811ms, rss 129MB)
+2026-08-07 21:28:15 [warn] [event-loop-stall] main process blocked for 5225ms [likely sleep: duration_heuristic] (task none, total 18, cumulative 40811ms, rss 131MB)
+2026-08-07 21:36:29 [warn] [event-loop-stall] main process blocked for 483374ms [likely sleep: duration_heuristic] (task none, total 18, cumulative 40811ms, rss 131MB)
+2026-08-07 21:36:29 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:36:29 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:36:29 [info] [EventLogging] Flushing 8 events
+2026-08-07 21:36:29 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 21:36:29 [info] [process-memory] trigger=interval tree_rss_sum=382MB electron(7)=379MB children(2)=3MB top=[electron_main:78575:131MB electron_renderer:78652:88MB electron_renderer:78590:48MB electron_utility:78581:37MB electron_gpu:78579:33MB] sys_free=4584MB/36864MB sys_free_raw=62MB
+2026-08-07 21:36:30 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 21:36:30 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 21:36:30 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 21:36:30 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:36:30 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:36:30 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:36:30 [info] [remote-tools-device] authenticated
+2026-08-07 21:36:44 [warn] [event-loop-stall] main process blocked for 846ms (task none, total 19, cumulative 41657ms, rss 159MB)
+2026-08-07 21:36:44 [info] [process-memory] trigger=stall tree_rss_sum=441MB electron(7)=438MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:119MB electron_renderer:78590:48MB electron_utility:78581:38MB electron_gpu:78579:33MB] sys_free=4618MB/36864MB sys_free_raw=67MB
+2026-08-07 21:39:23 [warn] [event-loop-stall] main process blocked for 146422ms [likely sleep: duration_heuristic] (task none, total 19, cumulative 41657ms, rss 156MB)
+2026-08-07 21:39:23 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:39:23 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:39:23 [info] [EventLogging] Flushing 6 events
+2026-08-07 21:39:23 [info] [process-memory] trigger=interval tree_rss_sum=467MB electron(7)=464MB children(2)=3MB top=[electron_main:78575:156MB electron_renderer:78652:147MB electron_renderer:78590:48MB electron_utility:78581:38MB electron_gpu:78579:33MB] sys_free=4597MB/36864MB sys_free_raw=64MB
+2026-08-07 21:39:24 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:39:24 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:39:24 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:39:24 [info] [remote-tools-device] authenticated
+2026-08-07 21:43:57 [warn] [event-loop-stall] main process blocked for 262821ms [likely sleep: duration_heuristic] (task none, total 19, cumulative 41657ms, rss 155MB)
+2026-08-07 21:43:57 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:43:57 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:43:57 [info] [EventLogging] Flushing 5 events
+2026-08-07 21:43:57 [info] [process-memory] trigger=interval tree_rss_sum=474MB electron(7)=471MB children(2)=3MB top=[electron_main:78575:155MB electron_renderer:78652:154MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:34MB] sys_free=4599MB/36864MB sys_free_raw=67MB
+2026-08-07 21:43:58 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:43:58 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:43:58 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:43:59 [info] [remote-tools-device] authenticated
+2026-08-07 21:44:05 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 21:44:05 [info] [process-memory] trigger=pressure tree_rss_sum=585MB electron(7)=582MB children(2)=3MB top=[electron_renderer:78652:260MB electron_main:78575:161MB electron_renderer:78590:48MB electron_utility:78581:38MB electron_gpu:78579:34MB] sys_free=4780MB/36864MB sys_free_raw=318MB
+2026-08-07 21:44:14 [warn] [event-loop-stall] main process blocked for 7218ms [likely sleep: duration_heuristic] (task none, total 19, cumulative 41657ms, rss 165MB)
+2026-08-07 21:44:27 [warn] [event-loop-stall] main process blocked for 2803ms (task none, total 20, cumulative 44460ms, rss 166MB)
+2026-08-07 21:44:27 [info] [process-memory] trigger=stall tree_rss_sum=592MB electron(7)=588MB children(2)=3MB top=[electron_renderer:78652:260MB electron_main:78575:166MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:34MB] sys_free=4473MB/36864MB sys_free_raw=70MB
+2026-08-07 21:59:45 [warn] [event-loop-stall] main process blocked for 910866ms [likely sleep: duration_heuristic] (task none, total 20, cumulative 44460ms, rss 166MB)
+2026-08-07 21:59:45 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 21:59:45 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 21:59:45 [info] [EventLogging] Flushing 8 events
+2026-08-07 21:59:45 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 21:59:45 [info] [process-memory] trigger=interval tree_rss_sum=592MB electron(7)=589MB children(2)=3MB top=[electron_renderer:78652:260MB electron_main:78575:166MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:34MB] sys_free=4459MB/36864MB sys_free_raw=91MB
+2026-08-07 21:59:45 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 21:59:46 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 21:59:46 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 21:59:46 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 21:59:46 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 21:59:46 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 21:59:46 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 21:59:47 [info] [remote-tools-device] authenticated
+2026-08-07 22:13:55 [warn] [event-loop-stall] main process blocked for 834786ms [likely sleep: duration_heuristic] (task none, total 20, cumulative 44460ms, rss 203MB)
+2026-08-07 22:13:55 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:13:55 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:13:55 [info] [EventLogging] Flushing 5 events
+2026-08-07 22:13:55 [info] [process-memory] trigger=interval tree_rss_sum=631MB electron(7)=627MB children(2)=3MB top=[electron_renderer:78652:260MB electron_main:78575:203MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:34MB] sys_free=4759MB/36864MB sys_free_raw=303MB
+2026-08-07 22:13:56 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:13:56 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:13:56 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:13:56 [info] [remote-tools-device] authenticated
+2026-08-07 22:14:43 [warn] [event-loop-stall] main process blocked for 32994ms [likely sleep: duration_heuristic] (task webrequest:before-send-headers=0ms, total 20, cumulative 44460ms, rss 195MB)
+2026-08-07 22:14:43 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:14:43 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:14:43 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 22:14:43 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 22:14:44 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:14:45 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:14:45 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:14:45 [info] [remote-tools-device] authenticated
+2026-08-07 22:14:54 [warn] [event-loop-stall] main process blocked for 545ms (task none, total 21, cumulative 45005ms, rss 199MB)
+2026-08-07 22:14:54 [info] [process-memory] trigger=stall tree_rss_sum=624MB electron(7)=621MB children(2)=3MB top=[electron_renderer:78652:257MB electron_main:78575:199MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:35MB] sys_free=4768MB/36864MB sys_free_raw=92MB
+2026-08-07 22:14:56 [info] [EventLogging] Flushing 8 events
+2026-08-07 22:14:59 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:15:00 [info] [process-memory] trigger=interval tree_rss_sum=523MB electron(7)=520MB children(2)=3MB top=[electron_main:78575:199MB electron_renderer:78652:156MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:34MB] sys_free=4536MB/36864MB sys_free_raw=63MB
+2026-08-07 22:27:14 [warn] [event-loop-stall] main process blocked for 721211ms [likely sleep: duration_heuristic] (task none, total 21, cumulative 45005ms, rss 201MB)
+2026-08-07 22:27:14 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:27:14 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:27:15 [info] [EventLogging] Flushing 4 events
+2026-08-07 22:27:15 [info] [RemotePluginManager] Periodic tick upgrading to full pass (staleness 3600000ms, elapsed 4548127ms)
+2026-08-07 22:27:15 [info] [RemotePluginManager] Starting remote plugins sync
+2026-08-07 22:27:15 [info] [updater] Using GrowthBook check_interval_ticks=1 (default 4)
+2026-08-07 22:27:15 [info] [updater] Update URL: https://api.anthropic.com
+2026-08-07 22:27:15 [info] [updater] Checking for updates
+2026-08-07 22:27:15 [info] [process-memory] trigger=interval tree_rss_sum=535MB electron(7)=532MB children(2)=3MB top=[electron_main:78575:201MB electron_renderer:78652:166MB electron_renderer:78590:48MB electron_utility:78581:39MB electron_gpu:78579:35MB] sys_free=4003MB/36864MB sys_free_raw=62MB
+2026-08-07 22:27:15 [info] [growthbook] loaded 249 features (0 changed)
+2026-08-07 22:27:15 [info] [growthbook] next refresh in 60 min
+2026-08-07 22:27:15 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 22:27:15 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 22:27:15 [info] [PluginsFetcher] fetchAccountEnabledPlugins: 0 plugins
+2026-08-07 22:27:15 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 22:27:15 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:27:16 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:27:16 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:27:16 [info] [remote-tools-device] authenticated
+2026-08-07 22:27:17 [info] [LocalPluginsReader] Found 2 local plugins
+2026-08-07 22:27:17 [info] [LocalPluginsReader] Found 2 enabled local plugins (2 installed)
+2026-08-07 22:29:42 [warn] [event-loop-stall] main process blocked for 115848ms [likely sleep: duration_heuristic] (task none, total 21, cumulative 45005ms, rss 114MB)
+2026-08-07 22:29:42 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 22:29:42 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 22:29:42 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:29:42 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:29:42 [info] [EventLogging] Flushing 8 events
+2026-08-07 22:29:42 [info] [process-memory] trigger=interval tree_rss_sum=343MB electron(7)=340MB children(2)=3MB top=[electron_main:78575:116MB electron_renderer:78652:69MB electron_renderer:78590:46MB electron_utility:78581:36MB electron_gpu:78579:33MB] sys_free=4093MB/36864MB sys_free_raw=102MB
+2026-08-07 22:29:43 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:29:43 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:29:43 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:29:43 [info] [remote-tools-device] authenticated
+2026-08-07 22:29:45 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 22:29:57 [warn] [event-loop-stall] main process blocked for 625ms (task none, total 22, cumulative 45630ms, rss 146MB)
+2026-08-07 22:30:01 [info] [process-memory] trigger=stall tree_rss_sum=461MB electron(7)=458MB children(2)=3MB top=[electron_renderer:78652:155MB electron_main:78575:146MB electron_renderer:78590:46MB electron_utility:78581:38MB electron_gpu:78579:34MB] sys_free=3250MB/36864MB sys_free_raw=67MB
+2026-08-07 22:30:01 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:30:09 [warn] [event-loop-stall] main process blocked for 6588ms [likely sleep: duration_heuristic] (task none, total 22, cumulative 45630ms, rss 140MB)
+2026-08-07 22:30:32 [warn] [event-loop-stall] main process blocked for 7382ms [likely sleep: duration_heuristic] (task none, total 22, cumulative 45630ms, rss 142MB)
+2026-08-07 22:30:43 [info] [EventLogging] Flushing 6 events
+2026-08-07 22:31:04 [warn] [event-loop-stall] main process blocked for 18303ms [likely sleep: duration_heuristic] (task none, total 22, cumulative 45630ms, rss 146MB)
+2026-08-07 22:31:04 [info] [process-memory] trigger=interval tree_rss_sum=463MB electron(7)=460MB children(2)=3MB top=[electron_renderer:78652:153MB electron_main:78575:146MB electron_renderer:78590:47MB electron_utility:78581:38MB electron_gpu:78579:33MB] sys_free=4033MB/36864MB sys_free_raw=64MB
+2026-08-07 22:31:20 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:34:49 [warn] [event-loop-stall] main process blocked for 208794ms [likely sleep: duration_heuristic] (task none, total 22, cumulative 45630ms, rss 152MB)
+2026-08-07 22:34:49 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:34:49 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:34:49 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 22:34:49 [info] [sessions-bridge] Backing off for 1000ms { attempt: 1 }
+2026-08-07 22:34:49 [info] [EventLogging] Flushing 5 events
+2026-08-07 22:34:49 [info] [process-memory] trigger=pressure tree_rss_sum=465MB(electron-only) electron(7)=465MB children=unavailable(ps-failed) top=[electron_renderer:78652:153MB electron_main:78575:152MB electron_renderer:78590:47MB electron_utility:78581:38MB electron_gpu:78579:33MB] sys_free=4266MB/36864MB sys_free_raw=138MB
+2026-08-07 22:34:50 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:34:50 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:34:50 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:34:50 [info] [remote-tools-device] authenticated
+2026-08-07 22:36:23 [warn] [event-loop-stall] main process blocked for 86200ms [likely sleep: duration_heuristic] (task none, total 22, cumulative 45630ms, rss 160MB)
+2026-08-07 22:36:23 [info] [remote-tools-device] pong timeout (1 consecutive) — resetting
+2026-08-07 22:36:23 [info] [remote-tools-device] reconnect #1 in 1000ms
+2026-08-07 22:36:23 [error] [sessions-bridge] Poll error, backing off: This operation was aborted
+2026-08-07 22:36:23 [info] [sessions-bridge] Backing off for 2000ms { attempt: 2 }
+2026-08-07 22:36:23 [info] [EventLogging] Flushing 5 events
+2026-08-07 22:36:23 [info] [process-memory] trigger=interval tree_rss_sum=477MB electron(7)=475MB children(2)=3MB top=[electron_main:78575:160MB electron_renderer:78652:152MB electron_renderer:78590:47MB electron_utility:78581:38MB electron_gpu:78579:34MB] sys_free=3942MB/36864MB sys_free_raw=17MB
+2026-08-07 22:36:24 [info] [remote-tools-device] connecting wss://bridge.claudeusercontent.com/devices/<blob>/mac/bridge
+2026-08-07 22:36:24 [info] [oauth-v2] lookup orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03 cacheKey=a473d7bb-17ac-43a7-abc0-a1343d7c2805:be178002-0d99-4029-b73b-e0e2e8bc5b03:https://api.anthropic.com:user:profile
+2026-08-07 22:36:24 [info] [oauth-v2] using cached token for orgId=be178002-0d99-4029-b73b-e0e2e8bc5b03
+2026-08-07 22:36:24 [info] [remote-tools-device] authenticated
+2026-08-07 22:36:26 [error] [sessions-bridge] Poll error, backing off: net::ERR_NETWORK_IO_SUSPENDED
+2026-08-07 22:36:26 [info] [sessions-bridge] Backing off for 4000ms { attempt: 3 }
+2026-08-07 22:36:27 [warn] [event-loop-stall] main process blocked for 681ms [likely sleep: power_event] (task none, total 22, cumulative 45630ms, rss 150MB)
+2026-08-07 22:36:55 [warn] [event-loop-stall] main process blocked for 898ms (task none, total 23, cumulative 46528ms, rss 156MB)
+2026-08-07 22:36:55 [info] [process-memory] trigger=stall tree_rss_sum=457MB electron(7)=454MB children(2)=3MB top=[electron_main:78575:156MB electron_renderer:78652:155MB electron_utility:78581:36MB electron_gpu:78579:32MB electron_renderer:78590:32MB] sys_free=4109MB/36864MB sys_free_raw=65MB
+2026-08-07 22:37:18 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:37:18 [info] [process-memory] trigger=pressure tree_rss_sum=455MB electron(7)=452MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:156MB electron_utility:78581:36MB electron_renderer:78590:31MB electron_gpu:78579:29MB] sys_free=4310MB/36864MB sys_free_raw=68MB
+2026-08-07 22:37:23 [info] [process-memory] trigger=interval tree_rss_sum=457MB electron(7)=454MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:158MB electron_utility:78581:36MB electron_renderer:78590:31MB electron_gpu:78579:29MB] sys_free=4207MB/36864MB sys_free_raw=63MB
+2026-08-07 22:37:24 [info] [EventLogging] Flushing 6 events
+2026-08-07 22:37:32 [info] [sessions-bridge] System resumed; waking poll loop
+2026-08-07 22:37:32 [info] [sessions-bridge] Scheduled session_ingress_token refresh for cse_01XW9fvDo1i1BYaXaTMe9oFh in 1890s (exp=2026-08-08T03:14:03.000Z)
+2026-08-07 22:38:18 [info] [process-memory] trigger=interval tree_rss_sum=415MB electron(7)=412MB children(2)=3MB top=[electron_main:78575:142MB electron_renderer:78652:132MB electron_renderer:78590:34MB electron_utility:78581:33MB electron_gpu:78579:29MB] sys_free=4472MB/36864MB sys_free_raw=67MB
+2026-08-07 22:38:23 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:38:23 [info] [process-memory] trigger=pressure tree_rss_sum=420MB electron(7)=417MB children(2)=3MB top=[electron_main:78575:149MB electron_renderer:78652:130MB electron_utility:78581:35MB electron_renderer:78590:34MB electron_gpu:78579:30MB] sys_free=4495MB/36864MB sys_free_raw=65MB
+2026-08-07 22:38:32 [info] [EventLogging] Flushing 3 events
+2026-08-07 22:39:19 [info] [process-memory] trigger=interval tree_rss_sum=423MB electron(7)=420MB children(2)=3MB top=[electron_main:78575:147MB electron_renderer:78652:134MB electron_utility:78581:36MB electron_renderer:78590:34MB electron_gpu:78579:30MB] sys_free=4519MB/36864MB sys_free_raw=255MB
+2026-08-07 22:39:28 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:39:28 [info] [process-memory] trigger=pressure tree_rss_sum=430MB electron(7)=427MB children(2)=3MB top=[electron_main:78575:154MB electron_renderer:78652:136MB electron_utility:78581:36MB electron_renderer:78590:34MB electron_gpu:78579:30MB] sys_free=4364MB/36864MB sys_free_raw=105MB
+2026-08-07 22:40:23 [info] [process-memory] trigger=interval tree_rss_sum=444MB electron(7)=441MB children(2)=3MB top=[electron_renderer:78652:164MB electron_main:78575:143MB electron_utility:78581:34MB electron_renderer:78590:33MB electron_gpu:78579:28MB] sys_free=4913MB/36864MB sys_free_raw=182MB
+2026-08-07 22:40:28 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:40:33 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:40:33 [info] [process-memory] trigger=pressure tree_rss_sum=454MB electron(7)=451MB children(2)=3MB top=[electron_renderer:78652:164MB electron_main:78575:150MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:29MB] sys_free=4439MB/36864MB sys_free_raw=67MB
+2026-08-07 22:41:26 [info] [process-memory] trigger=interval tree_rss_sum=509MB electron(7)=506MB children(2)=3MB top=[electron_main:78575:202MB electron_renderer:78652:167MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=3482MB/36864MB sys_free_raw=73MB
+2026-08-07 22:41:33 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:41:38 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:41:38 [info] [process-memory] trigger=pressure tree_rss_sum=450MB electron(7)=447MB children(2)=3MB top=[electron_main:78575:192MB electron_renderer:78652:120MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=3586MB/36864MB sys_free_raw=67MB
+2026-08-07 22:42:28 [info] [process-memory] trigger=interval tree_rss_sum=444MB electron(7)=441MB children(2)=3MB top=[electron_renderer:78652:155MB electron_main:78575:153MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:29MB] sys_free=4911MB/36864MB sys_free_raw=404MB
+2026-08-07 22:42:38 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:42:43 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:42:43 [info] [process-memory] trigger=pressure tree_rss_sum=452MB electron(7)=449MB children(2)=3MB top=[electron_main:78575:160MB electron_renderer:78652:155MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:29MB] sys_free=4887MB/36864MB sys_free_raw=360MB
+2026-08-07 22:43:25 [info] [process-memory] trigger=interval tree_rss_sum=448MB electron(7)=445MB children(2)=3MB top=[electron_main:78575:160MB electron_renderer:78652:152MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4604MB/36864MB sys_free_raw=95MB
+2026-08-07 22:43:43 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:43:48 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:43:48 [info] [process-memory] trigger=pressure tree_rss_sum=410MB electron(7)=407MB children(2)=3MB top=[electron_main:78575:155MB electron_renderer:78652:120MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:30MB] sys_free=4778MB/36864MB sys_free_raw=75MB
+2026-08-07 22:44:29 [info] [process-memory] trigger=interval tree_rss_sum=451MB electron(7)=448MB children(2)=3MB top=[electron_main:78575:161MB electron_renderer:78652:153MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4693MB/36864MB sys_free_raw=158MB
+2026-08-07 22:44:48 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:44:53 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:44:53 [info] [process-memory] trigger=pressure tree_rss_sum=440MB electron(7)=437MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:145MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:29MB] sys_free=4665MB/36864MB sys_free_raw=103MB
+2026-08-07 22:45:32 [info] [process-memory] trigger=interval tree_rss_sum=414MB electron(7)=411MB children(2)=3MB top=[electron_main:78575:162MB electron_renderer:78652:117MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:30MB] sys_free=4761MB/36864MB sys_free_raw=123MB
+2026-08-07 22:45:53 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:45:58 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:45:58 [info] [process-memory] trigger=pressure tree_rss_sum=450MB electron(7)=447MB children(2)=3MB top=[electron_main:78575:164MB electron_renderer:78652:149MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4965MB/36864MB sys_free_raw=315MB
+2026-08-07 22:46:28 [info] [process-memory] trigger=interval tree_rss_sum=399MB electron(7)=396MB children(2)=3MB top=[electron_main:78575:154MB electron_renderer:78652:109MB electron_utility:78581:34MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4430MB/36864MB sys_free_raw=114MB
+2026-08-07 22:46:58 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:47:03 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:47:03 [info] [process-memory] trigger=pressure tree_rss_sum=441MB electron(7)=438MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:147MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4093MB/36864MB sys_free_raw=67MB
+2026-08-07 22:47:15 [info] [RemotePluginManager] Starting remote plugins sync (quick — skipping user-plugin cleanup)
+2026-08-07 22:47:15 [info] [PluginsFetcher] fetchAutoInstalledPlugins: 0 plugins
+2026-08-07 22:47:15 [info] [RemotePluginManager] Delta: 0 to download, 0 to remove
+2026-08-07 22:47:15 [info] [RemotePluginManager] Sync complete: 0 downloaded, 0 removed, 0 orphans cleaned
+2026-08-07 22:47:30 [info] [process-memory] trigger=interval tree_rss_sum=412MB electron(7)=409MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:119MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:29MB] sys_free=4226MB/36864MB sys_free_raw=207MB
+2026-08-07 22:48:03 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:48:08 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:48:08 [info] [process-memory] trigger=pressure tree_rss_sum=446MB electron(7)=443MB children(2)=3MB top=[electron_main:78575:161MB electron_renderer:78652:150MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4354MB/36864MB sys_free_raw=115MB
+2026-08-07 22:48:25 [info] [process-memory] trigger=interval tree_rss_sum=437MB electron(7)=433MB children(2)=3MB top=[electron_main:78575:156MB electron_renderer:78652:145MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4141MB/36864MB sys_free_raw=69MB
+2026-08-07 22:49:08 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:49:13 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:49:13 [info] [process-memory] trigger=pressure tree_rss_sum=450MB electron(7)=447MB children(2)=3MB top=[electron_main:78575:163MB electron_renderer:78652:151MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4178MB/36864MB sys_free_raw=128MB
+2026-08-07 22:49:29 [info] [process-memory] trigger=interval tree_rss_sum=451MB electron(7)=448MB children(2)=3MB top=[electron_main:78575:164MB electron_renderer:78652:151MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:30MB] sys_free=4867MB/36864MB sys_free_raw=792MB
+2026-08-07 22:50:13 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:50:18 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:50:18 [info] [process-memory] trigger=pressure tree_rss_sum=420MB electron(7)=416MB children(2)=3MB top=[electron_main:78575:157MB electron_renderer:78652:130MB electron_utility:78581:34MB electron_renderer:78590:31MB electron_gpu:78579:29MB] sys_free=4168MB/36864MB sys_free_raw=81MB
+2026-08-07 22:50:27 [info] [process-memory] trigger=interval tree_rss_sum=422MB electron(7)=419MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:130MB electron_utility:78581:34MB electron_renderer:78590:31MB electron_gpu:78579:30MB] sys_free=4362MB/36864MB sys_free_raw=272MB
+2026-08-07 22:51:18 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:51:23 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:51:23 [info] [process-memory] trigger=pressure tree_rss_sum=432MB electron(7)=429MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:135MB electron_utility:78581:34MB electron_renderer:78590:32MB electron_gpu:78579:29MB] sys_free=4163MB/36864MB sys_free_raw=69MB
+2026-08-07 22:51:25 [info] [process-memory] trigger=interval tree_rss_sum=427MB electron(7)=423MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:128MB electron_utility:78581:34MB electron_renderer:78590:32MB electron_gpu:78579:29MB] sys_free=4164MB/36864MB sys_free_raw=72MB
+2026-08-07 22:52:23 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:52:28 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:52:28 [info] [process-memory] trigger=interval tree_rss_sum=454MB electron(7)=451MB children(2)=3MB top=[electron_renderer:78652:158MB electron_main:78575:158MB electron_utility:78581:35MB electron_renderer:78590:32MB electron_gpu:78579:29MB] sys_free=4225MB/36864MB sys_free_raw=92MB
+2026-08-07 22:53:24 [info] [process-memory] trigger=interval tree_rss_sum=435MB electron(7)=431MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:140MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=3403MB/36864MB sys_free_raw=69MB
+2026-08-07 22:53:28 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:53:33 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:53:33 [info] [process-memory] trigger=pressure tree_rss_sum=436MB electron(7)=433MB children(2)=3MB top=[electron_main:78575:159MB electron_renderer:78652:140MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4862MB/36864MB sys_free_raw=432MB
+2026-08-07 22:54:25 [info] [process-memory] trigger=interval tree_rss_sum=479MB electron(7)=476MB children(2)=3MB top=[electron_main:78575:197MB electron_renderer:78652:145MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4223MB/36864MB sys_free_raw=78MB
+2026-08-07 22:54:33 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:54:38 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:54:38 [info] [process-memory] trigger=pressure tree_rss_sum=462MB electron(7)=459MB children(2)=3MB top=[electron_main:78575:186MB electron_renderer:78652:140MB electron_utility:78581:34MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4307MB/36864MB sys_free_raw=85MB
+2026-08-07 22:55:20 [info] [process-memory] trigger=interval tree_rss_sum=502MB electron(7)=499MB children(2)=3MB top=[electron_main:78575:202MB electron_renderer:78652:159MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4399MB/36864MB sys_free_raw=172MB
+2026-08-07 22:55:38 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:55:43 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:55:43 [info] [process-memory] trigger=pressure tree_rss_sum=451MB electron(7)=448MB children(2)=3MB top=[electron_main:78575:166MB electron_renderer:78652:145MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4405MB/36864MB sys_free_raw=239MB
+2026-08-07 22:56:25 [info] [process-memory] trigger=interval tree_rss_sum=559MB electron(7)=556MB children(2)=3MB top=[electron_renderer:78652:257MB electron_main:78575:167MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:28MB] sys_free=4286MB/36864MB sys_free_raw=97MB
+2026-08-07 22:56:43 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:56:48 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:56:48 [info] [process-memory] trigger=pressure tree_rss_sum=562MB electron(7)=559MB children(2)=3MB top=[electron_renderer:78652:255MB electron_main:78575:169MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:30MB] sys_free=4283MB/36864MB sys_free_raw=104MB
+2026-08-07 22:57:26 [info] [process-memory] trigger=interval tree_rss_sum=434MB electron(7)=431MB children(2)=3MB top=[electron_main:78575:157MB electron_renderer:78652:136MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4314MB/36864MB sys_free_raw=126MB
+2026-08-07 22:57:48 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:57:53 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:57:53 [info] [process-memory] trigger=pressure tree_rss_sum=427MB electron(7)=424MB children(2)=3MB top=[electron_main:78575:152MB electron_renderer:78652:136MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:29MB] sys_free=4325MB/36864MB sys_free_raw=160MB
+2026-08-07 22:58:29 [info] [process-memory] trigger=interval tree_rss_sum=444MB electron(7)=440MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:148MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:31MB] sys_free=4530MB/36864MB sys_free_raw=340MB
+2026-08-07 22:58:53 [info] [EventLogging] Flushing 1 events
+2026-08-07 22:58:58 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 22:58:58 [info] [process-memory] trigger=pressure tree_rss_sum=471MB electron(7)=468MB children(2)=3MB top=[electron_renderer:78652:166MB electron_main:78575:163MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:31MB] sys_free=4492MB/36864MB sys_free_raw=288MB
+2026-08-07 22:59:31 [info] [process-memory] trigger=interval tree_rss_sum=440MB electron(7)=437MB children(2)=3MB top=[electron_main:78575:155MB electron_renderer:78652:147MB electron_utility:78581:34MB electron_renderer:78590:33MB electron_gpu:78579:29MB] sys_free=4257MB/36864MB sys_free_raw=65MB
+2026-08-07 22:59:45 [info] [WorktreePool] untracked-dir GC: 24 untracked dir(s), 0 past min age, 0 removed
+2026-08-07 22:59:58 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:00:03 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:00:03 [info] [process-memory] trigger=pressure tree_rss_sum=480MB electron(7)=477MB children(2)=3MB top=[electron_main:78575:169MB electron_renderer:78652:169MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4620MB/36864MB sys_free_raw=393MB
+2026-08-07 23:00:34 [info] [process-memory] trigger=interval tree_rss_sum=452MB electron(7)=449MB children(2)=3MB top=[electron_main:78575:160MB electron_renderer:78652:155MB electron_utility:78581:35MB electron_renderer:78590:31MB electron_gpu:78579:30MB] sys_free=4877MB/36864MB sys_free_raw=642MB
+2026-08-07 23:01:03 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:01:08 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:01:08 [info] [process-memory] trigger=pressure tree_rss_sum=458MB electron(7)=455MB children(2)=3MB top=[electron_main:78575:164MB electron_renderer:78652:156MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4407MB/36864MB sys_free_raw=96MB
+2026-08-07 23:01:31 [info] [process-memory] trigger=interval tree_rss_sum=451MB electron(7)=448MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:156MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4335MB/36864MB sys_free_raw=57MB
+2026-08-07 23:02:08 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:02:13 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:02:13 [info] [process-memory] trigger=pressure tree_rss_sum=447MB electron(7)=444MB children(2)=3MB top=[electron_main:78575:156MB electron_renderer:78652:153MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4520MB/36864MB sys_free_raw=71MB
+2026-08-07 23:02:29 [info] [process-memory] trigger=interval tree_rss_sum=448MB electron(7)=445MB children(2)=3MB top=[electron_main:78575:157MB electron_renderer:78652:154MB electron_utility:78581:35MB electron_renderer:78590:33MB electron_gpu:78579:30MB] sys_free=4641MB/36864MB sys_free_raw=245MB
+2026-08-07 23:03:13 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:03:18 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:03:18 [info] [process-memory] trigger=pressure tree_rss_sum=606MB electron(7)=603MB children(2)=3MB top=[electron_renderer:78652:270MB electron_main:78575:180MB electron_renderer:78590:44MB electron_utility:78581:36MB electron_gpu:78579:32MB] sys_free=4701MB/36864MB sys_free_raw=178MB
+2026-08-07 23:03:32 [info] [process-memory] trigger=interval tree_rss_sum=580MB electron(7)=577MB children(2)=3MB top=[electron_renderer:78652:248MB electron_main:78575:176MB electron_renderer:78590:44MB electron_utility:78581:35MB electron_gpu:78579:32MB] sys_free=3504MB/36864MB sys_free_raw=75MB
+2026-08-07 23:04:18 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:04:23 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:04:23 [info] [process-memory] trigger=pressure tree_rss_sum=558MB electron(7)=555MB children(2)=3MB top=[electron_renderer:78652:247MB electron_main:78575:166MB electron_renderer:78590:39MB electron_utility:78581:35MB electron_gpu:78579:30MB] sys_free=4453MB/36864MB sys_free_raw=67MB
+2026-08-07 23:04:37 [info] [process-memory] trigger=interval tree_rss_sum=458MB electron(7)=455MB children(2)=3MB top=[electron_main:78575:158MB electron_renderer:78652:157MB electron_renderer:78590:37MB electron_utility:78581:35MB electron_gpu:78579:30MB] sys_free=4588MB/36864MB sys_free_raw=201MB
+2026-08-07 23:05:20 [info] [SkillsPlugin] Window focused — polling now (last poll was 28279040ms ago)
+2026-08-07 23:05:20 [info] [SkillsPlugin] Starting skills sync
+2026-08-07 23:05:20 [info] [SkillsPlugin] Found 6 enabled skills
+2026-08-07 23:05:20 [info] [SkillsPlugin] Delta: 2 to download, 0 to remove
+2026-08-07 23:05:20 [info] [SkillsPlugin] Sync complete: 2 downloaded, 0 failed, 0 removed, 0 orphans cleaned
+2026-08-07 23:05:23 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:05:28 [warn] [CliGovernor] memory pressure (warning): would evict 0 idle session(s), 0 effective
+2026-08-07 23:05:28 [info] [process-memory] trigger=pressure tree_rss_sum=490MB electron(7)=487MB children(2)=3MB top=[electron_main:78575:185MB electron_renderer:78652:157MB electron_renderer:78590:42MB electron_utility:78581:35MB electron_gpu:78579:30MB] sys_free=4634MB/36864MB sys_free_raw=71MB
+2026-08-07 23:05:37 [info] [process-memory] trigger=interval tree_rss_sum=488MB electron(7)=485MB children(2)=3MB top=[electron_main:78575:200MB electron_renderer:78652:140MB electron_renderer:78590:43MB electron_utility:78581:35MB electron_gpu:78579:30MB] sys_free=4595MB/36864MB sys_free_raw=72MB
+2026-08-07 23:06:20 [info] beforeQuit: handler fired, going down
+2026-08-07 23:06:20 [info] beforeQuit: handler is not yet run, preventing quit and cleaning things up
+2026-08-07 23:06:20 [info] Starting onQuitCleanup, hiding windows
+2026-08-07 23:06:20 [info] Running onQuitCleanup: flushEventQueue
+2026-08-07 23:06:20 [info] [EventLogging] Flushing 1 events
+2026-08-07 23:06:20 [info] Running onQuitCleanup: quick-entry-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: mcp-shutdown
+2026-08-07 23:06:20 [info] Running onQuitCleanup: preview-cleanup
+2026-08-07 23:06:20 [info] [Launch] Updating active servers store { count: 0, servers: '[]' }
+2026-08-07 23:06:20 [info] Running onQuitCleanup: plan-usage-history
+2026-08-07 23:06:20 [info] Running onQuitCleanup: flush-web-storage
+2026-08-07 23:06:20 [info] Running onQuitCleanup: persist-session-popouts
+2026-08-07 23:06:20 [info] [popout-restore] Saving 0 session popout(s) for next launch
+2026-08-07 23:06:20 [info] Running onQuitCleanup: feedback-window-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: webcontentsview-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: prototype-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: remote-server-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: remote-tools-device-cleanup
+2026-08-07 23:06:20 [info] [remote-tools-device] close
+2026-08-07 23:06:20 [info] Running onQuitCleanup: direct-mcp-host-shutdown
+2026-08-07 23:06:20 [info] Running onQuitCleanup: popout-window-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: sim-sidecar
+2026-08-07 23:06:20 [info] Running onQuitCleanup: sim-recordings
+2026-08-07 23:06:20 [info] Running onQuitCleanup: local-mcp-server-cleanup
+2026-08-07 23:06:20 [info] [LocalMcpServerManager] Closing all (0 servers)
+2026-08-07 23:06:20 [info] Running onQuitCleanup: coworkMemorySync
+2026-08-07 23:06:20 [info] Running onQuitCleanup: session-health-tracking
+2026-08-07 23:06:20 [info] Running onQuitCleanup: lam-session-stop-all
+2026-08-07 23:06:20 [info] Running onQuitCleanup: pty-host-shutdown
+2026-08-07 23:06:20 [info] Running onQuitCleanup: local-session-stop-all
+2026-08-07 23:06:20 [info] Running onQuitCleanup: local-session-pty-cleanup
+2026-08-07 23:06:20 [info] Running onQuitCleanup: local-session-flush
+2026-08-07 23:06:20 [info] Running onQuitCleanup: plugin-mcp-server-cleanup
+2026-08-07 23:06:20 [info] [LocalMcpServerManager] Closing all (0 servers)
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: quick-entry-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: preview-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: feedback-window-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: remote-tools-device-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: popout-window-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: sim-sidecar
+2026-08-07 23:06:20 [info] [LocalMcpServerManager] Closing all (0 servers)
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: lam-session-stop-all
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: pty-host-shutdown
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: local-session-stop-all
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: local-session-pty-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: plan-usage-history
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: prototype-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: coworkMemorySync
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: session-health-tracking
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: plugin-mcp-server-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: mcp-shutdown
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: local-mcp-server-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: local-session-flush
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: persist-session-popouts
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: remote-server-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: direct-mcp-host-shutdown
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: webcontentsview-cleanup
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: sim-recordings
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: flushEventQueue
+2026-08-07 23:06:20 [info] Successfully run onQuitCleanup: flush-web-storage
+2026-08-07 23:06:20 [info] Successully ran all onQuitCleanup handlers, marking readyForQuit
+2026-08-07 23:06:20 [info] beforeQuit: handler fired, going down
+2026-08-07 23:06:20 [info] beforeQuit: handler is ready for quit, so quitting
+2026-08-07 23:06:20 [info] willQuit: handler fired, going down
+2026-08-07 23:06:20 [info] willQuit: handler is ready for quit, so quitting
